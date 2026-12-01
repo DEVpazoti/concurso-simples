@@ -87,6 +87,12 @@ npm run dev        # abre em http://localhost:3010
 - Nome e endereço do site ficam em `site/src/lib/site.ts`.
 - `alertas` do extrator **não** aparecem no site: são só para revisão humana.
 
+## Publicação
+- Código: https://github.com/DEVpazoti/concurso-simples (público). Os PDFs de `dados/editais/` ficam fora do git (são grandes; os links estão em `dados/fontes.json`).
+- Site no ar: https://concurso-simples.vercel.app (Vercel, projeto `concurso-simples`, pasta raiz `site`).
+- Todo `git push` na `main` publica sozinho. Fluxo para atualizar dados: `npm run dados` em `site/`, commit, push.
+- Variável na Vercel: `NEXT_PUBLIC_URL_SITE=https://concurso-simples.vercel.app` (troque quando tiver domínio próprio).
+
 ## Dados atuais do site (01/12/2026)
 - **98 concursos**: SP 53, MG 39, RJ 6, com cerca de 15 mil vagas e 1.960 cargos.
 - **5 conferidos no edital** (`dados/gabarito/`) e **93 montados de resumos de notícia** (`dados/rascunhos/`), que aparecem no site como "Resumo preliminar · confira no edital".
