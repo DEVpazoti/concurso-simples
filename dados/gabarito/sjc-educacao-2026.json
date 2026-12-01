@@ -1,0 +1,260 @@
+{
+  "orgao": "Prefeitura Municipal de São José dos Campos",
+  "esfera": "municipal",
+  "municipio": "São José dos Campos",
+  "uf": "SP",
+  "numero_edital": "02/2025",
+  "banca": "FGV",
+  "site_inscricao": "https://conhecimento.fgv.br/concursos/prefsjceducacao25",
+  "inscricao_inicio": "2026-01-05",
+  "inscricao_fim": "2026-02-03",
+  "isencao_prazo": "05 a 07/01/2026, para famílias de baixa renda inscritas no CadÚnico (Lei Municipal 10.662/2023)",
+  "data_prova": "2026-03-29",
+  "local_prova": "São José dos Campos/SP",
+  "etapas": [
+    "Prova objetiva",
+    "Redação",
+    "Avaliação de títulos"
+  ],
+  "validade_anos": 1,
+  "salario_min": null,
+  "salario_max": null,
+  "taxa_min": null,
+  "taxa_max": null,
+  "cargos": [
+    {
+      "nome": "Professor I",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena com habilitação para educação infantil e anos iniciais do fundamental"
+      ],
+      "vagas_total": 10,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 24.38,
+      "salario_tipo": "hora_aula",
+      "salario_observacao": "+ Hora de Trabalho Coletivo (HTC) de 20% do vencimento base",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 98.8
+    },
+    {
+      "nome": "Professor II",
+      "especialidade": "Artes",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena com habilitação em Artes"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 24.38,
+      "salario_tipo": "hora_aula",
+      "salario_observacao": "+ Hora de Trabalho Coletivo (HTC) de 20% do vencimento base",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 98.8
+    },
+    {
+      "nome": "Professor II",
+      "especialidade": "Ciências",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena com habilitação em Ciências"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 24.38,
+      "salario_tipo": "hora_aula",
+      "salario_observacao": "+ Hora de Trabalho Coletivo (HTC) de 20% do vencimento base",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 98.8
+    },
+    {
+      "nome": "Professor II",
+      "especialidade": "Educação Física",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena com habilitação em Educação Física"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 24.38,
+      "salario_tipo": "hora_aula",
+      "salario_observacao": "+ Hora de Trabalho Coletivo (HTC) de 20% do vencimento base",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 98.8
+    },
+    {
+      "nome": "Professor II",
+      "especialidade": "Geografia",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena com habilitação em Geografia"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 24.38,
+      "salario_tipo": "hora_aula",
+      "salario_observacao": "+ Hora de Trabalho Coletivo (HTC) de 20% do vencimento base",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 98.8
+    },
+    {
+      "nome": "Professor II",
+      "especialidade": "História",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena com habilitação em História"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 24.38,
+      "salario_tipo": "hora_aula",
+      "salario_observacao": "+ Hora de Trabalho Coletivo (HTC) de 20% do vencimento base",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 98.8
+    },
+    {
+      "nome": "Professor II",
+      "especialidade": "Inglês",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena com habilitação em Inglês"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 24.38,
+      "salario_tipo": "hora_aula",
+      "salario_observacao": "+ Hora de Trabalho Coletivo (HTC) de 20% do vencimento base",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 98.8
+    },
+    {
+      "nome": "Professor II",
+      "especialidade": "Matemática",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena com habilitação em Matemática"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 24.38,
+      "salario_tipo": "hora_aula",
+      "salario_observacao": "+ Hora de Trabalho Coletivo (HTC) de 20% do vencimento base",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 98.8
+    },
+    {
+      "nome": "Professor II",
+      "especialidade": "Português",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena com habilitação em Português"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 24.38,
+      "salario_tipo": "hora_aula",
+      "salario_observacao": "+ Hora de Trabalho Coletivo (HTC) de 20% do vencimento base",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 98.8
+    }
+  ],
+  "provas": [
+    {
+      "cargos": [
+        "Professor I"
+      ],
+      "total_questoes": 60,
+      "duracao_horas": 4.5,
+      "nota_minima": null,
+      "disciplinas": [
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 30,
+          "peso": 1,
+          "topicos": []
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 30,
+          "peso": 1,
+          "topicos": []
+        }
+      ]
+    },
+    {
+      "cargos": [
+        "Professor II"
+      ],
+      "total_questoes": 70,
+      "duracao_horas": 4.5,
+      "nota_minima": null,
+      "disciplinas": [
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 40,
+          "peso": 1,
+          "topicos": []
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 30,
+          "peso": 1,
+          "topicos": []
+        }
+      ]
+    }
+  ],
+  "resumo": "A Prefeitura de São José dos Campos abriu 18 vagas para professores da rede municipal: Professor I (educação infantil e anos iniciais) e Professor II em 8 disciplinas. O pagamento é por hora-aula, R$ 24,38, mais 20% para preparo de aulas.",
+  "campos_ausentes": [
+    "carga_horaria_semanal"
+  ],
+  "alertas": [
+    "Edital nº 02/2025 retificado em 23/01/2026 (durante as inscrições)",
+    "Remuneração por hora-aula, não mensal"
+  ]
+}

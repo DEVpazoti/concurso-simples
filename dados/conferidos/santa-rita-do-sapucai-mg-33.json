@@ -1,0 +1,157 @@
+{
+  "orgao": "Câmara de Santa Rita do Sapucaí",
+  "esfera": "municipal",
+  "municipio": "Santa Rita do Sapucaí",
+  "uf": "MG",
+  "numero_edital": "01/2026",
+  "banca": "Instituto IDEAP",
+  "site_inscricao": "www.institutoideap.org.br",
+  "inscricao_inicio": "2026-12-28",
+  "inscricao_fim": "2027-01-26",
+  "isencao_prazo": null,
+  "data_prova": "2027-02-28",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva",
+    "Prova prática (Auxiliar de Manutenção Predial)"
+  ],
+  "validade_anos": 2.0,
+  "salario_min": 2271.59,
+  "salario_max": 4842.55,
+  "taxa_min": 60.0,
+  "taxa_max": 100.0,
+  "cargos": [
+    {
+      "nome": "Agente de Serviços Gerais",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2271.59,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Analista de Finanças",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Ciências Contábeis, Administração ou Direito",
+        "Registro no CRC quando aplicável",
+        "2 anos de experiência em contabilidade pública"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4842.55,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Assistente Administrativo",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 5,
+      "vagas_pcd": 1,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2824.86,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Auxiliar de Manutenção Predial",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental completo",
+        "Conhecimentos de manutenção predial"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2824.86,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Motorista",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino médio completo",
+        "CNH B há 2 anos",
+        "2 anos de experiência como motorista"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2824.86,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Vigilante Patrimonial",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [
+        "Ensino médio completo",
+        "Noções de vigilância patrimonial"
+      ],
+      "vagas_total": 4,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2824.86,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Pode haver regime de escala",
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 80.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Câmara de Santa Rita do Sapucaí abriu concurso com 12 vagas e cadastro reserva em 6 cargos. Tem cargos do nível fundamental ao superior. Os salários vão de R$ 2.271,59 a R$ 4.842,55. Inscrições até 26/1/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

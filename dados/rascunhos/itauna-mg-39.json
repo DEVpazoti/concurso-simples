@@ -1,0 +1,47 @@
+{
+  "orgao": "Prefeitura de Itaúna",
+  "esfera": "municipal",
+  "municipio": "Itaúna",
+  "uf": "MG",
+  "numero_edital": null,
+  "banca": "IBGP",
+  "site_inscricao": "www.ibgpconcursos.com.br",
+  "inscricao_inicio": "2027-01-26",
+  "inscricao_fim": "2027-02-24",
+  "isencao_prazo": null,
+  "data_prova": "2027-04-25",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 3697.06,
+  "salario_max": 3697.06,
+  "taxa_min": 80.0,
+  "taxa_max": 80.0,
+  "cargos": [
+    {
+      "nome": "Agente de Trânsito",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [],
+      "vagas_total": 6,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3697.06,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 80.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Itaúna abriu concurso com 6 vagas para Agente de Trânsito. Exige nível médio. O salário é de R$ 3.697,06. Inscrições até 24/2/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

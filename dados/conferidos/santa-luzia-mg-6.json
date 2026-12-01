@@ -1,0 +1,1666 @@
+{
+  "orgao": "Prefeitura de Santa Luzia",
+  "esfera": "municipal",
+  "municipio": "Santa Luzia",
+  "uf": "MG",
+  "numero_edital": "01/2026",
+  "banca": "COTEC/FADENOR",
+  "site_inscricao": "cotec.fadenor.com.br",
+  "inscricao_inicio": "2026-12-17",
+  "inscricao_fim": "2027-01-15",
+  "isencao_prazo": "Isenção para inscritos no CadÚnico, pedido de 14 a 16/12/2026 no site da COTEC",
+  "data_prova": "2027-03-14",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva",
+    "Redação (cargos indicados no edital)",
+    "Parecer jurídico (Procurador)",
+    "Prova de títulos (nível superior)"
+  ],
+  "validade_anos": 2.0,
+  "salario_min": 1622.41,
+  "salario_max": 8628.87,
+  "taxa_min": 70.0,
+  "taxa_max": 175.0,
+  "cargos": [
+    {
+      "nome": "Analista Administrativo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Administração",
+        "Registro no conselho",
+        "Noções de informática"
+      ],
+      "vagas_total": 24,
+      "vagas_pcd": 1,
+      "vagas_negros": 5,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Analista de Sistemas",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "TI",
+      "requisitos": [
+        "Superior (tecnólogo ou graduação) em Informática"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4584.21,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Arqueólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Arqueologia"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Arquiteto e Urbanista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Superior em Arquitetura e Urbanismo",
+        "Registro no conselho"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8461.51,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Arquivista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Arquivologia",
+        "Registro na DRT",
+        "Noções de informática"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Assistente Administrativo",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 32,
+      "vagas_pcd": 2,
+      "vagas_negros": 6,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2405.14,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Assistente da Procuradoria",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "jurídica",
+      "requisitos": [
+        "Ensino médio completo",
+        "Noções de informática"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2405.14,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ gratificação GAAJ + auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Assistente Social",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "assistência social",
+      "requisitos": [
+        "Superior em Serviço Social",
+        "Registro no conselho"
+      ],
+      "vagas_total": 9,
+      "vagas_pcd": null,
+      "vagas_negros": 2,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Auditor",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Superior em Ciências Contábeis ou Direito",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5235.94,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Auxiliar de Secretaria",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 14,
+      "vagas_pcd": 1,
+      "vagas_negros": 3,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3672.69,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Auxiliar de Serviço Educacional",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 9,
+      "vagas_pcd": null,
+      "vagas_negros": 2,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2080.49,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 70.0
+    },
+    {
+      "nome": "Bibliotecário",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Superior em Biblioteconomia",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Biólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Ciências Biológicas",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Cerimonialista",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2835.04,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Contador",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Contabilidade",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5503.9,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Controlador Interno",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Superior em Contábeis, Direito, Economia, Gestão/Administração Pública ou Administração",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5235.94,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Coveiro",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2080.49,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 70.0
+    },
+    {
+      "nome": "Dentista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Odontologia",
+        "Registro no conselho"
+      ],
+      "vagas_total": 17,
+      "vagas_pcd": 1,
+      "vagas_negros": 3,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3983.13,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Economista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Ciências Econômicas",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5503.9,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Enfermeiro",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Enfermagem",
+        "Registro no conselho"
+      ],
+      "vagas_total": 50,
+      "vagas_pcd": 3,
+      "vagas_negros": 10,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5003.41,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Engenheiro Civil",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Superior em Engenharia Civil",
+        "Registro no conselho"
+      ],
+      "vagas_total": 9,
+      "vagas_pcd": null,
+      "vagas_negros": 2,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8461.51,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Engenheiro Agrimensor",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Superior em Engenharia de Agrimensura",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8461.51,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Engenheiro Agrônomo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Superior em Engenharia Agronômica",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8461.51,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Engenheiro Ambiental",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Superior em Engenharia Ambiental",
+        "Registro no conselho"
+      ],
+      "vagas_total": 4,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8461.51,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Engenheiro de Segurança do Trabalho",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "segurança",
+      "requisitos": [
+        "Superior em Engenharia ou Arquitetura",
+        "Especialização em Engenharia de Segurança do Trabalho",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8461.51,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Engenheiro de Trânsito",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "segurança",
+      "requisitos": [
+        "Superior em Engenharia ou Arquitetura",
+        "Especialização em Engenharia de Trânsito",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8461.51,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Engenheiro Eletricista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Superior em Engenharia Elétrica",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8461.51,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Engenheiro Florestal",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Superior em Engenharia Florestal",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8461.51,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Engenheiro Sanitário",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Engenharia Sanitária",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8461.51,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Farmacêutico",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Farmácia",
+        "Registro no conselho"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3983.13,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Fiscal Ambiental",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Superior completo com qualificação em gestão ambiental ou área correlata"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ gratificação GAMPIF + auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Fiscal de Posturas",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Qualquer curso superior"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ gratificação GAMPIF + auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Fiscal de Tributos",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Qualquer curso superior"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 1622.41,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ gratificação de produtividade GIPFT + auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Fiscal Sanitário II",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Qualquer curso superior"
+      ],
+      "vagas_total": 8,
+      "vagas_pcd": null,
+      "vagas_negros": 2,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4437.8,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ gratificação GAMPIF + auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Fisioterapeuta",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Fisioterapia",
+        "Registro no conselho"
+      ],
+      "vagas_total": 12,
+      "vagas_pcd": 1,
+      "vagas_negros": 2,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3983.13,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Fonoaudiólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Fonoaudiologia",
+        "Registro no conselho"
+      ],
+      "vagas_total": 6,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3983.13,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Geógrafo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Geografia",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5235.94,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Geólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Superior em Geologia",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5235.94,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Historiador",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em História (bacharelado e licenciatura)"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Jornalista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Comunicação Social ou Jornalismo",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Médico do Trabalho",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Medicina",
+        "Especialização em Medicina do Trabalho",
+        "Registro no CRM"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8628.87,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Médico Generalista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Medicina",
+        "Registro no CRM"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 6961.25,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Médico Veterinário",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Medicina Veterinária",
+        "Registro no conselho"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3983.13,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Museólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Museologia (ou pós/experiência na área)"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Nutricionista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Nutrição",
+        "Registro no conselho"
+      ],
+      "vagas_total": 9,
+      "vagas_pcd": null,
+      "vagas_negros": 2,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Oficial Fazendário",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Qualquer curso superior"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2405.14,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ gratificação GAMPPF + auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Pregoeiro",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2835.04,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Professor de Educação Básica - PEB II",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura em Pedagogia ou Normal Superior com habilitação para Educação Infantil e 1º ao 5º ano"
+      ],
+      "vagas_total": 156,
+      "vagas_pcd": 8,
+      "vagas_negros": 31,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4578.84,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 24,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Professor de Educação Básica - PEB III",
+      "especialidade": "Arte",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na área"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4578.84,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 24,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Professor de Educação Básica - PEB III",
+      "especialidade": "Ciências",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na área"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4578.84,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 24,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Professor de Educação Básica - PEB III",
+      "especialidade": "Educação Física",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na área"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4578.84,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 24,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Professor de Educação Básica - PEB III",
+      "especialidade": "Ensino Religioso",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na área"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4578.84,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 24,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Professor de Educação Básica - PEB III",
+      "especialidade": "Geografia",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na área"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4578.84,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 24,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Professor de Educação Básica - PEB III",
+      "especialidade": "História",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na área"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4578.84,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 24,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Professor de Educação Básica - PEB III",
+      "especialidade": "Inglês",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na área"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4578.84,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 24,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Professor de Educação Básica - PEB III",
+      "especialidade": "Língua Portuguesa",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na área"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4578.84,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 24,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Professor de Educação Básica - PEB III",
+      "especialidade": "Matemática",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na área"
+      ],
+      "vagas_total": 7,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4578.84,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 24,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Psicólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Psicologia",
+        "Registro no conselho"
+      ],
+      "vagas_total": 12,
+      "vagas_pcd": 1,
+      "vagas_negros": 2,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Supervisor Pedagógico",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Pedagogia com especialização em Supervisão Pedagógica"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8207.15,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Técnico Agrícola",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "administrativa",
+      "requisitos": [
+        "Técnico agrícola de nível médio",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 95.0
+    },
+    {
+      "nome": "Técnico Ambiental",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "administrativa",
+      "requisitos": [
+        "Técnico de nível médio na área ambiental",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 95.0
+    },
+    {
+      "nome": "Técnico em Saúde Bucal",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "saúde",
+      "requisitos": [
+        "Curso técnico na área",
+        "Registro no conselho"
+      ],
+      "vagas_total": 12,
+      "vagas_pcd": 1,
+      "vagas_negros": 2,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 1852.26,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 95.0
+    },
+    {
+      "nome": "Técnico em Edificações",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "engenharia",
+      "requisitos": [
+        "Técnico em Edificações",
+        "Registro no conselho"
+      ],
+      "vagas_total": 8,
+      "vagas_pcd": null,
+      "vagas_negros": 2,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2835.04,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 95.0
+    },
+    {
+      "nome": "Técnico em Enfermagem",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "saúde",
+      "requisitos": [
+        "Curso técnico na área",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 1852.26,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 95.0
+    },
+    {
+      "nome": "Técnico em Geoprocessamento",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "administrativa",
+      "requisitos": [
+        "Técnico com qualificação em Geoprocessamento"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2835.04,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 95.0
+    },
+    {
+      "nome": "Técnico em Informática",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "TI",
+      "requisitos": [
+        "Técnico em Informática"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 95.0
+    },
+    {
+      "nome": "Técnico em Paisagismo",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "administrativa",
+      "requisitos": [
+        "Técnico em Paisagismo",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 95.0
+    },
+    {
+      "nome": "Terapeuta Ocupacional",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Terapia Ocupacional",
+        "Registro no conselho"
+      ],
+      "vagas_total": 4,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3983.13,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Tesoureiro",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Contábeis, Economia, Engenharia, Direito ou Administração",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Topógrafo",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "engenharia",
+      "requisitos": [
+        "Técnico em Topografia",
+        "Registro no conselho"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2835.04,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 95.0
+    },
+    {
+      "nome": "Turismólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Bacharelado em Turismo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3809.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 125.0
+    },
+    {
+      "nome": "Procurador Municipal",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "jurídica",
+      "requisitos": [
+        "Superior em Direito",
+        "Registro na OAB",
+        "2 anos de atividade jurídica"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8394.64,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ gratificação de metas jurídicas + auxílio-alimentação",
+      "beneficios": [
+        "Auxílio-alimentação"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 175.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Santa Luzia abriu concurso com 454 vagas e cadastro reserva em 72 cargos. Tem cargos do nível fundamental ao superior. Os salários vão de R$ 1.622,41 a R$ 8.628,87. Inscrições até 15/1/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

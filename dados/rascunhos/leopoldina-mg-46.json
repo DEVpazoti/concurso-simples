@@ -1,0 +1,47 @@
+{
+  "orgao": "Prefeitura de Leopoldina",
+  "esfera": "municipal",
+  "municipio": "Leopoldina",
+  "uf": "MG",
+  "numero_edital": null,
+  "banca": "IBGP",
+  "site_inscricao": "www.ibgpconcursos.com.br",
+  "inscricao_inicio": "2027-01-25",
+  "inscricao_fim": "2027-02-23",
+  "isencao_prazo": null,
+  "data_prova": "2027-03-21",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 2467.44,
+  "salario_max": 2467.44,
+  "taxa_min": 90.0,
+  "taxa_max": 90.0,
+  "cargos": [
+    {
+      "nome": "Guarda Civil Municipal",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [],
+      "vagas_total": 4,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2467.44,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 90.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Leopoldina abriu concurso com 4 vagas para Guarda Civil Municipal. Exige nível médio. O salário é de R$ 2.467,44. Inscrições até 23/2/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "orgao": "Prefeitura de Nova Ponte",
+  "esfera": "municipal",
+  "municipio": "Nova Ponte",
+  "uf": "MG",
+  "numero_edital": "02/2026",
+  "banca": "Apta Concursos",
+  "site_inscricao": "www.aptaconcursos.com.br",
+  "inscricao_inicio": "2027-01-18",
+  "inscricao_fim": "2027-02-21",
+  "isencao_prazo": null,
+  "data_prova": "2027-03-21",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva"
+  ],
+  "validade_anos": 2.0,
+  "salario_min": 2862.85,
+  "salario_max": 2862.85,
+  "taxa_min": 120.0,
+  "taxa_max": 120.0,
+  "cargos": [
+    {
+      "nome": "Docente",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena em Pedagogia"
+      ],
+      "vagas_total": 77,
+      "vagas_pcd": 7,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2862.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "25 horas-aula semanais",
+      "beneficios": [],
+      "carga_horaria_semanal": 25,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Docente",
+      "especialidade": "Língua Portuguesa",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na disciplina"
+      ],
+      "vagas_total": 4,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2862.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "25 horas-aula semanais",
+      "beneficios": [],
+      "carga_horaria_semanal": 25,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Docente",
+      "especialidade": "Matemática",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na disciplina"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2862.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "25 horas-aula semanais",
+      "beneficios": [],
+      "carga_horaria_semanal": 25,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Docente",
+      "especialidade": "História",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena em História ou Ciências Sociais"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2862.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "25 horas-aula semanais",
+      "beneficios": [],
+      "carga_horaria_semanal": 25,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Docente",
+      "especialidade": "Geografia",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena em Geografia ou Ciências Sociais"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2862.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "25 horas-aula semanais",
+      "beneficios": [],
+      "carga_horaria_semanal": 25,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Docente",
+      "especialidade": "Ciências",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Superior em Ciências Biológicas ou Biologia"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2862.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "25 horas-aula semanais",
+      "beneficios": [],
+      "carga_horaria_semanal": 25,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Docente",
+      "especialidade": "Educação Física",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena em Educação Física",
+        "Registro no CREF"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2862.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "25 horas-aula semanais",
+      "beneficios": [],
+      "carga_horaria_semanal": 25,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Docente",
+      "especialidade": "Língua Inglesa",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena em Letras/Inglês"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2862.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": "25 horas-aula semanais",
+      "beneficios": [],
+      "carga_horaria_semanal": 25,
+      "taxa_inscricao": 120.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Nova Ponte abriu concurso com 89 vagas em 8 cargos. Exige nível superior. O salário é de R$ 2.862,85. Inscrições até 21/2/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

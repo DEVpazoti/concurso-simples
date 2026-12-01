@@ -1,0 +1,208 @@
+{
+  "orgao": "SP-Águas - Agência de Águas do Estado de São Paulo",
+  "esfera": "estadual",
+  "municipio": null,
+  "uf": "SP",
+  "numero_edital": "01/2026",
+  "banca": "FGV Conhecimento",
+  "site_inscricao": "conhecimento.fgv.br/concursos/spaguas26",
+  "inscricao_inicio": "2026-11-17",
+  "inscricao_fim": "2026-12-17",
+  "isencao_prazo": "Pedido de isenção de 17 a 19/11/2026",
+  "data_prova": "2027-01-31",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva",
+    "Prova discursiva",
+    "Avaliação de títulos"
+  ],
+  "validade_anos": 2.0,
+  "salario_min": 10366.0,
+  "salario_max": 12070.0,
+  "taxa_min": 110.0,
+  "taxa_max": 110.0,
+  "cargos": [
+    {
+      "nome": "Especialista em Regulação e Fiscalização de Recursos Hídricos I",
+      "especialidade": "Gestão de Recursos Hídricos",
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Superior completo em qualquer área"
+      ],
+      "vagas_total": 77,
+      "vagas_pcd": 4,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 12070.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ vale-refeição de R$ 55 por dia trabalhado",
+      "beneficios": [
+        "Vale-refeição"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 110.0
+    },
+    {
+      "nome": "Especialista em Regulação e Fiscalização de Recursos Hídricos I",
+      "especialidade": "Gestão Ambiental e Recursos Hídricos",
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Superior completo em qualquer área"
+      ],
+      "vagas_total": 59,
+      "vagas_pcd": 3,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 12070.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ vale-refeição de R$ 55 por dia trabalhado",
+      "beneficios": [
+        "Vale-refeição"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 110.0
+    },
+    {
+      "nome": "Especialista em Regulação e Fiscalização de Recursos Hídricos I",
+      "especialidade": "Direito e Regulação Econômica de Recursos Hídricos",
+      "escolaridade": "superior",
+      "area": "jurídica",
+      "requisitos": [
+        "Superior completo em qualquer área"
+      ],
+      "vagas_total": 16,
+      "vagas_pcd": 1,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 12070.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ vale-refeição de R$ 55 por dia trabalhado",
+      "beneficios": [
+        "Vale-refeição"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 110.0
+    },
+    {
+      "nome": "Especialista em Regulação e Fiscalização de Recursos Hídricos I",
+      "especialidade": "Monitoramento Hidrológico e Ciência de Dados",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Superior completo em qualquer área"
+      ],
+      "vagas_total": 18,
+      "vagas_pcd": 1,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 12070.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ vale-refeição de R$ 55 por dia trabalhado",
+      "beneficios": [
+        "Vale-refeição"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 110.0
+    },
+    {
+      "nome": "Analista de Suporte à Regulação de Recursos Hídricos I",
+      "especialidade": "Administração Pública",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior completo em qualquer área"
+      ],
+      "vagas_total": 8,
+      "vagas_pcd": 1,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 10366.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ vale-refeição de R$ 55 por dia trabalhado",
+      "beneficios": [
+        "Vale-refeição"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 110.0
+    },
+    {
+      "nome": "Analista de Suporte à Regulação de Recursos Hídricos I",
+      "especialidade": "Direito",
+      "escolaridade": "superior",
+      "area": "jurídica",
+      "requisitos": [
+        "Superior completo em qualquer área"
+      ],
+      "vagas_total": 5,
+      "vagas_pcd": 1,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 10366.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ vale-refeição de R$ 55 por dia trabalhado",
+      "beneficios": [
+        "Vale-refeição"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 110.0
+    },
+    {
+      "nome": "Analista de Suporte à Regulação de Recursos Hídricos I",
+      "especialidade": "Econômico-Financeira",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior completo em qualquer área"
+      ],
+      "vagas_total": 4,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 10366.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ vale-refeição de R$ 55 por dia trabalhado",
+      "beneficios": [
+        "Vale-refeição"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 110.0
+    },
+    {
+      "nome": "Analista de Suporte à Regulação de Recursos Hídricos I",
+      "especialidade": "Tecnologia da Informação e Ciência de Dados",
+      "escolaridade": "superior",
+      "area": "TI",
+      "requisitos": [
+        "Superior completo em qualquer área"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 10366.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ vale-refeição de R$ 55 por dia trabalhado",
+      "beneficios": [
+        "Vale-refeição"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 110.0
+    }
+  ],
+  "provas": [],
+  "resumo": "SP-Águas - Agência de Águas do Estado de São Paulo abriu concurso com 190 vagas em 8 cargos. Exige nível superior. Os salários vão de R$ 10.366,00 a R$ 12.070,00. Inscrições até 17/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

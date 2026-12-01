@@ -1,0 +1,57 @@
+{
+  "orgao": "Prefeitura de Angra dos Reis",
+  "esfera": "municipal",
+  "municipio": "Angra dos Reis",
+  "uf": "RJ",
+  "numero_edital": "01/2026",
+  "banca": "IDIB",
+  "site_inscricao": "www.idib.org.br",
+  "inscricao_inicio": "2026-11-18",
+  "inscricao_fim": "2026-12-21",
+  "isencao_prazo": "Pedido de isenção de 18 a 19/11/2026 (hipossuficientes e doadores de sangue)",
+  "data_prova": "2027-01-24",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva",
+    "Redação",
+    "Inspeção de saúde",
+    "Teste de aptidão física",
+    "Avaliação psicológica",
+    "Investigação social",
+    "Curso de formação"
+  ],
+  "validade_anos": 2.0,
+  "salario_min": 3872.27,
+  "salario_max": 3872.27,
+  "taxa_min": 133.0,
+  "taxa_max": 133.0,
+  "cargos": [
+    {
+      "nome": "Guarda Civil Municipal",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [
+        "Ensino médio completo",
+        "CNH categoria AB"
+      ],
+      "vagas_total": 200,
+      "vagas_pcd": 20,
+      "vagas_negros": 50,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3872.27,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ adicional de periculosidade de 30%",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 133.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Angra dos Reis abriu concurso com 200 vagas e cadastro reserva para Guarda Civil Municipal. Exige nível médio. O salário é de R$ 3.872,27. Inscrições até 21/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

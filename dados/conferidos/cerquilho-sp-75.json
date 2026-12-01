@@ -1,0 +1,189 @@
+{
+  "orgao": "Prefeitura de Cerquilho",
+  "esfera": "municipal",
+  "municipio": "Cerquilho",
+  "uf": "SP",
+  "numero_edital": "01/2026",
+  "banca": "AVANÇASP",
+  "site_inscricao": "www.avancasp.org.br",
+  "inscricao_inicio": "2026-11-06",
+  "inscricao_fim": "2026-12-07",
+  "isencao_prazo": null,
+  "data_prova": "2027-01-24",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva"
+  ],
+  "validade_anos": 2.0,
+  "salario_min": 1660.2,
+  "salario_max": 5078.62,
+  "taxa_min": 55.0,
+  "taxa_max": 86.0,
+  "cargos": [
+    {
+      "nome": "Auxiliar de Limpeza",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 10,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 1660.2,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 500"
+      ],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 55.0
+    },
+    {
+      "nome": "Coveiro",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 1660.2,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 500"
+      ],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 55.0
+    },
+    {
+      "nome": "Merendeira Servente",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 10,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 1660.2,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 500"
+      ],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 55.0
+    },
+    {
+      "nome": "Operário de Serviços Gerais",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 10,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 1660.2,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 500"
+      ],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 55.0
+    },
+    {
+      "nome": "Agente Comunitário de Saúde",
+      "especialidade": "UBSF Barreiro Rico",
+      "escolaridade": "medio",
+      "area": "saúde",
+      "requisitos": [
+        "Ensino médio ou técnico completo",
+        "Morar na área (Barreiro Rico, Córrego Fundo e Loteamento Ribeiro)"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3242.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 500"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 70.0
+    },
+    {
+      "nome": "Fonoaudiólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Fonoaudiologia",
+        "Registro no conselho",
+        "1 ano de experiência"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5078.62,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 500"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 86.0
+    },
+    {
+      "nome": "Terapeuta Ocupacional",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Terapia Ocupacional",
+        "Registro no conselho",
+        "1 ano de experiência"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5078.62,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 500"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 86.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Cerquilho abriu concurso com 35 vagas e cadastro reserva em 7 cargos. Tem cargos do nível fundamental ao superior. Os salários vão de R$ 1.660,20 a R$ 5.078,62. Inscrições até 7/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

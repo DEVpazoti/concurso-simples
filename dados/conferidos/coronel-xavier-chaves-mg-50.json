@@ -1,0 +1,69 @@
+{
+  "orgao": "Câmara de Coronel Xavier Chaves",
+  "esfera": "municipal",
+  "municipio": "Coronel Xavier Chaves",
+  "uf": "MG",
+  "numero_edital": "01/2026",
+  "banca": "IDEPI",
+  "site_inscricao": null,
+  "inscricao_inicio": "2027-01-06",
+  "inscricao_fim": "2027-02-04",
+  "isencao_prazo": null,
+  "data_prova": "2027-03-07",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 1800.0,
+  "salario_max": 3569.14,
+  "taxa_min": 80.0,
+  "taxa_max": 100.0,
+  "cargos": [
+    {
+      "nome": "Analista Administrativo",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1800.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": null
+    },
+    {
+      "nome": "Contador",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Ciências Contábeis",
+        "Registro no CRC"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3569.14,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": null
+    }
+  ],
+  "provas": [],
+  "resumo": "Câmara de Coronel Xavier Chaves abriu concurso com 3 vagas em 2 cargos. Tem cargos do nível médio ao superior. Os salários vão de R$ 1.800,00 a R$ 3.569,14. Inscrições até 4/2/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

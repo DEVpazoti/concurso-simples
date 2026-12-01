@@ -1,0 +1,507 @@
+{
+  "orgao": "Prefeitura de Paraguaçu",
+  "esfera": "municipal",
+  "municipio": "Paraguaçu",
+  "uf": "MG",
+  "numero_edital": "01/2026",
+  "banca": "IBDO Projetos",
+  "site_inscricao": "www.ibdoprojetos.org.br",
+  "inscricao_inicio": "2026-12-21",
+  "inscricao_fim": "2027-01-19",
+  "isencao_prazo": null,
+  "data_prova": "2027-02-28",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva"
+  ],
+  "validade_anos": 2.0,
+  "salario_min": 1638.83,
+  "salario_max": 20128.27,
+  "taxa_min": 80.0,
+  "taxa_max": 150.0,
+  "cargos": [
+    {
+      "nome": "Auxiliar Cozinheira",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Alfabetizado"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1638.83,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Auxiliar de Saúde Bucal",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "saúde",
+      "requisitos": [
+        "Alfabetizado",
+        "Registro no CRO"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1638.83,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Barqueiro MAF Nível 2",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "administrativa",
+      "requisitos": [
+        "Alfabetizado"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1807.25,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100; pode haver escala 12x36",
+      "beneficios": [],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Cozinheira",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Alfabetizado"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1807.25,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Monitor de Transporte Escolar",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "educação",
+      "requisitos": [
+        "Alfabetizado"
+      ],
+      "vagas_total": 15,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1638.83,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Motorista",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Alfabetizado",
+        "CNH D"
+      ],
+      "vagas_total": 4,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2011.92,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Operador de Máquinas Leves",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Alfabetizado",
+        "CNH C ou superior"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2418.91,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Operador de Máquinas Pesadas",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Alfabetizado",
+        "CNH D ou superior"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2680.83,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Servente Contínuo",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Alfabetizado"
+      ],
+      "vagas_total": 5,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1638.83,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Auxiliar de Educador",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "educação",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 5,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1638.83,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Escala 12x36 + abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Educador",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "educação",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 5,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2680.83,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Escala 12x36 + abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Guarda Civil Municipal",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 10,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2680.83,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Escala 12x36 + abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Técnico de Enfermagem",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "saúde",
+      "requisitos": [
+        "Técnico de Enfermagem",
+        "Registro no COREN"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2483.17,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Técnico de Enfermagem",
+      "especialidade": "ESF",
+      "escolaridade": "tecnico",
+      "area": "saúde",
+      "requisitos": [
+        "Técnico de Enfermagem",
+        "Registro no COREN"
+      ],
+      "vagas_total": 19,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3364.37,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Terapeuta Ocupacional",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior completo",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3391.22,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Enfermeiro",
+      "especialidade": "ESF",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior completo",
+        "Registro no COREN"
+      ],
+      "vagas_total": 8,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 6480.69,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Farmacêutico",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior completo",
+        "Registro no CRF"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3391.22,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Médico",
+      "especialidade": "ESF",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Medicina",
+        "Registro no CRM"
+      ],
+      "vagas_total": 9,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 20128.27,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Médico Psiquiatra",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Medicina",
+        "Registro no CRM",
+        "Especialização em Psiquiatria"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 5849.89,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Médico Regulador",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Medicina",
+        "Registro no CRM"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 5849.89,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Médico Veterinário",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior completo",
+        "Registro no CRMV"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3391.22,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Assistente Social",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "assistência social",
+      "requisitos": [
+        "Superior completo",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3391.22,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 150.0
+    },
+    {
+      "nome": "Nutricionista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior completo",
+        "Registro no CRN"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3391.22,
+      "salario_tipo": "mensal",
+      "salario_observacao": "+ abono de R$ 100",
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 150.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Paraguaçu abriu concurso com 100 vagas e cadastro reserva em 23 cargos. Tem cargos do nível fundamental ao superior. Os salários vão de R$ 1.638,83 a R$ 20.128,27. Inscrições até 19/1/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Todos os cargos recebem abono de R$ 100,00 além do vencimento.",
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

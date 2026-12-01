@@ -1,0 +1,17 @@
+﻿# texto bruto de terceiros usado só para descoberta
+dados/descoberta/textos.json
+dados/descoberta/sel.json
+
+# PDFs dos editais (grandes; links ficam em dados/fontes.json)
+dados/editais/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/settings.local.json

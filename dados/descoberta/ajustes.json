@@ -1,0 +1,154 @@
+{
+  "_sobre": "Correções manuais por cima do que scripts/montar_de_resumos.py deduz. Chave = id em sel.json.",
+  "_pular": [
+    "23",
+    "28",
+    "31",
+    "32",
+    "34",
+    "36",
+    "47",
+    "57",
+    "58",
+    "60",
+    "89",
+    "100",
+    "101",
+    "102",
+    "103"
+  ],
+  "_motivo_pular": {
+    "58": "Ariranha: a notícia descreve um benefício assistencial (frente de trabalho), não um concurso.",
+    "89": "Hospital de Força Aérea: é bolsa de residência/estágio, não cargo efetivo.",
+    "23": "Processo seletivo simplificado (temporário).",
+    "28": "Processo seletivo simplificado (temporário).",
+    "31": "Processo seletivo simplificado (temporário).",
+    "32": "Processo seletivo simplificado (temporário).",
+    "36": "Processo seletivo (contratação temporária).",
+    "47": "Processo seletivo simplificado (temporário).",
+    "34": "Consórcio com vagas em vários municípios; precisa de vagas_por_local montado à mão.",
+    "100": "Processo seletivo simplificado (temporário).",
+    "101": "Processo seletivo (cadastro reserva temporário).",
+    "102": "Processo seletivo (contratação temporária).",
+    "103": "Processo seletivo simplificado (temporário).",
+    "57": "TJ-SP já existe conferido à mão (dados/gabarito).",
+    "60": "Guaratinguetá já existe conferido à mão (dados/gabarito)."
+  },
+  "4": {
+    "inscricao_inicio": null,
+    "alertas": [
+      "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+      "Cronograma do edital 001/PMSG/2026 (Guarda Nível II) suspenso por decisão judicial em 23/11/2026; inscrições serão reabertas por 30 dias. Datas podem mudar."
+    ],
+    "cargos_patch": {
+      "0": {
+        "salario": 3172.96,
+        "salario_tipo": "mensal"
+      },
+      "1": {
+        "salario": 4535.54,
+        "salario_tipo": "mensal"
+      }
+    }
+  },
+  "0": {
+    "cargos_patch": {
+      "*": {"escolaridade": "superior", "carga_horaria_semanal": 16, "salario": 2052.25, "salario_tipo": "mensal", "taxa_inscricao": 128.0},
+      "8": {"escolaridade": "medio", "carga_horaria_semanal": 24, "salario": 3078.38, "taxa_inscricao": 98.0},
+      "9": {"escolaridade": "medio", "carga_horaria_semanal": 24, "salario": 3078.38, "taxa_inscricao": 98.0}
+    }
+  },
+  "8": {
+    "inscricao_inicio": "2026-10-19"
+  },
+  "86": {
+    "salario_min": 2754.48,
+    "municipio": "São José dos Campos"
+  },
+  "9": {
+    "municipio": "Bocaiúva"
+  },
+  "12": {
+    "municipio": "Belo Horizonte"
+  },
+  "73": {
+    "municipio": "Campinas"
+  },
+  "78": {
+    "municipio": "Itu"
+  },
+  "93": {
+    "municipio": "São José dos Campos"
+  },
+  "96": {
+    "municipio": "Águas de Lindóia"
+  },
+  "30": {
+    "municipio": "Lavras"
+  },
+  "66": {
+    "municipio": "Santo André"
+  },
+  "95": {
+    "cargos": [
+      {
+        "nome": "Agente de Infraestrutura",
+        "especialidade": "Condutor de Veículos de Urgência",
+        "escolaridade": "fundamental",
+        "area": "saúde",
+        "requisitos": [],
+        "vagas_total": 3,
+        "vagas_pcd": null,
+        "vagas_negros": null,
+        "cadastro_reserva": true,
+        "vagas_por_local": [],
+        "salario": null,
+        "salario_tipo": "nao_informado",
+        "salario_observacao": null,
+        "beneficios": [],
+        "carga_horaria_semanal": 40,
+        "taxa_inscricao": 70.0
+      },
+      {
+        "nome": "Agente de Infraestrutura",
+        "especialidade": "Motorista de Veículos Leves e Pesados",
+        "escolaridade": "fundamental",
+        "area": "operacional",
+        "requisitos": [],
+        "vagas_total": 3,
+        "vagas_pcd": null,
+        "vagas_negros": null,
+        "cadastro_reserva": true,
+        "vagas_por_local": [],
+        "salario": null,
+        "salario_tipo": "nao_informado",
+        "salario_observacao": null,
+        "beneficios": [],
+        "carga_horaria_semanal": 40,
+        "taxa_inscricao": 70.0
+      },
+      {
+        "nome": "Agente de Infraestrutura",
+        "especialidade": "Operador de Empilhadeira",
+        "escolaridade": "medio",
+        "area": "operacional",
+        "requisitos": [],
+        "vagas_total": 1,
+        "vagas_pcd": null,
+        "vagas_negros": null,
+        "cadastro_reserva": true,
+        "vagas_por_local": [],
+        "salario": null,
+        "salario_tipo": "nao_informado",
+        "salario_observacao": null,
+        "beneficios": [],
+        "carga_horaria_semanal": 40,
+        "taxa_inscricao": 70.0
+      }
+    ],
+    "etapas": [
+      "Prova objetiva",
+      "Prova prática"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "orgao": "Polícia Militar do Estado de São Paulo",
+  "esfera": "estadual",
+  "municipio": null,
+  "uf": "SP",
+  "numero_edital": null,
+  "banca": "Fundação VUNESP",
+  "site_inscricao": null,
+  "inscricao_inicio": "2026-11-09",
+  "inscricao_fim": "2027-01-07",
+  "isencao_prazo": null,
+  "data_prova": "2027-02-28",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": null,
+  "salario_min": 5482.51,
+  "salario_max": 5482.51,
+  "taxa_min": 110.0,
+  "taxa_max": 110.0,
+  "cargos": [
+    {
+      "nome": "Aluno-Soldado PM",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [],
+      "vagas_total": 2000,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 5482.51,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 110.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Polícia Militar do Estado de São Paulo abriu concurso com 2000 vagas para Aluno-Soldado PM. Exige nível médio. O salário é de R$ 5.482,51. Inscrições até 7/1/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

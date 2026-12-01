@@ -1,0 +1,103 @@
+{
+  "orgao": "Prefeitura Municipal de Jacareí",
+  "esfera": "municipal",
+  "municipio": "Jacareí",
+  "uf": "SP",
+  "numero_edital": "4/2026",
+  "banca": "Publiconsult",
+  "site_inscricao": "www.publiconsult.com.br",
+  "inscricao_inicio": "2026-02-05",
+  "inscricao_fim": "2026-02-26",
+  "isencao_prazo": "Até 10/02/2026, por SEDEX com AR, para doadores de sangue, medula óssea (REDOME) ou cabelo",
+  "data_prova": "2026-03-29",
+  "local_prova": "Jacareí/SP",
+  "etapas": [
+    "Prova objetiva",
+    "Teste de Aptidão Física (30 melhores classificados)"
+  ],
+  "validade_anos": 2,
+  "salario_min": null,
+  "salario_max": null,
+  "taxa_min": null,
+  "taxa_max": null,
+  "cargos": [
+    {
+      "nome": "Agente de Defesa Civil",
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [
+        "Ensino médio completo",
+        "Idade entre 21 e 35 anos",
+        "CNH categoria D ou superior",
+        "Sem antecedentes criminais nos últimos 5 anos",
+        "Curso de primeiros socorros ou prevenção e combate a incêndio",
+        "Aprovação no TAF",
+        "Saber nadar"
+      ],
+      "vagas_total": 4,
+      "vagas_pcd": 0,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "salario": 2606.37,
+      "beneficios": [
+        "Vale-refeição R$ 30,00/dia",
+        "Vale-alimentação R$ 300,00",
+        "Vale-transporte"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 12.5,
+      "especialidade": null,
+      "vagas_por_local": [],
+      "salario_tipo": "mensal",
+      "salario_observacao": null
+    }
+  ],
+  "provas": [
+    {
+      "cargos": [
+        "todos"
+      ],
+      "total_questoes": 40,
+      "duracao_horas": 3,
+      "nota_minima": "50 pontos de 100",
+      "disciplinas": [
+        {
+          "nome": "Língua Portuguesa e Interpretação de Textos",
+          "questoes": 8,
+          "peso": 2,
+          "topicos": []
+        },
+        {
+          "nome": "Matemática e Raciocínio Lógico Quantitativo",
+          "questoes": 5,
+          "peso": 2,
+          "topicos": []
+        },
+        {
+          "nome": "Noções de Informática",
+          "questoes": 4,
+          "peso": 2,
+          "topicos": []
+        },
+        {
+          "nome": "Estatuto dos Servidores Públicos",
+          "questoes": 3,
+          "peso": 2,
+          "topicos": []
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 20,
+          "peso": 3,
+          "topicos": []
+        }
+      ]
+    }
+  ],
+  "resumo": "A Prefeitura de Jacareí abriu 4 vagas para Agente de Defesa Civil, que atua em emergências como enchentes e deslizamentos. Exige ensino médio, CNH categoria D e teste físico, e paga R$ 2.606,37 por mês.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Item 2.2 cita 'Concurso Público Nº 3/2026', mas o edital é o 4/2026",
+    "Edital consolidado com retificações de 29/05/2026 (tabela do TAF riscada e substituída)"
+  ]
+}

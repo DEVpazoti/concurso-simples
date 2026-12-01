@@ -1,0 +1,47 @@
+{
+  "orgao": "Polícia Militar de Minas Gerais",
+  "esfera": "estadual",
+  "municipio": null,
+  "uf": "MG",
+  "numero_edital": null,
+  "banca": null,
+  "site_inscricao": "www.policiamilitar.mg.gov.br",
+  "inscricao_inicio": "2026-11-10",
+  "inscricao_fim": "2026-12-10",
+  "isencao_prazo": null,
+  "data_prova": "2027-01-10",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": null,
+  "salario_min": 7912.17,
+  "salario_max": 12170.61,
+  "taxa_min": 243.0,
+  "taxa_max": 243.0,
+  "cargos": [
+    {
+      "nome": "Cadete do Curso de Formação de Oficiais da PMMG",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [],
+      "vagas_total": 90,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 7912.17,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 243.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Polícia Militar de Minas Gerais abriu concurso com 90 vagas para Cadete do Curso de Formação de Oficiais da PMMG. Exige nível médio. Os salários vão de R$ 7.912,17 a R$ 12.170,61. Inscrições até 10/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

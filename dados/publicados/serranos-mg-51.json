@@ -1,0 +1,89 @@
+{
+  "orgao": "Câmara de Serranos",
+  "esfera": "municipal",
+  "municipio": "Serranos",
+  "uf": "MG",
+  "numero_edital": "001/2026",
+  "banca": "Instituto DOM",
+  "site_inscricao": "www.institutodom.com",
+  "inscricao_inicio": "2026-12-01",
+  "inscricao_fim": "2027-01-04",
+  "isencao_prazo": null,
+  "data_prova": "2027-01-17",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 1714.44,
+  "salario_max": 3280.6,
+  "taxa_min": 100.0,
+  "taxa_max": 140.0,
+  "cargos": [
+    {
+      "nome": "Agente Administrativo",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 1714.44,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Auxiliar Técnico Legislativo",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 1714.44,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Contador",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Contabilidade",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3280.6,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 140.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Câmara de Serranos abriu concurso com 3 vagas e cadastro reserva em 3 cargos. Tem cargos do nível médio ao superior. Os salários vão de R$ 1.714,44 a R$ 3.280,60. Inscrições até 4/1/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

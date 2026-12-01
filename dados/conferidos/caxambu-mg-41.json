@@ -1,0 +1,102 @@
+{
+  "orgao": "Câmara de Caxambu",
+  "esfera": "municipal",
+  "municipio": "Caxambu",
+  "uf": "MG",
+  "numero_edital": "1/2026",
+  "banca": "Instituto Consulplan",
+  "site_inscricao": "www.institutoconsulplan.org.br",
+  "inscricao_inicio": "2026-12-28",
+  "inscricao_fim": "2027-01-28",
+  "isencao_prazo": null,
+  "data_prova": "2027-03-07",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva",
+    "Prova discursiva",
+    "Avaliação de títulos (nível superior)"
+  ],
+  "validade_anos": 2,
+  "salario_min": 2229.02,
+  "salario_max": 3457.85,
+  "taxa_min": 90.0,
+  "taxa_max": 110.0,
+  "cargos": [
+    {
+      "nome": "Agente Legislativo",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2229.02,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 561,02",
+        "Auxílio-saúde de R$ 361,82"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": null
+    },
+    {
+      "nome": "Analista de Comunicação",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Comunicação Social"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3457.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 561,02",
+        "Auxílio-saúde de R$ 361,82"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": null
+    },
+    {
+      "nome": "Analista Contábil",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Ciências Contábeis",
+        "Registro no CRC"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3457.85,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 561,02",
+        "Auxílio-saúde de R$ 361,82"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": null
+    }
+  ],
+  "provas": [],
+  "resumo": "Câmara de Caxambu abriu concurso com 5 vagas e cadastro reserva em 3 cargos. Tem cargos do nível médio ao superior. Os salários vão de R$ 2.229,02 a R$ 3.457,85. Inscrições até 28/1/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

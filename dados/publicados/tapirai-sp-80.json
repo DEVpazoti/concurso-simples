@@ -1,0 +1,691 @@
+{
+  "orgao": "Prefeitura de Tapiraí",
+  "esfera": "municipal",
+  "municipio": "Tapiraí",
+  "uf": "SP",
+  "numero_edital": "CPPMT 001/2026",
+  "banca": "IGECS",
+  "site_inscricao": "www.igecs.org.br",
+  "inscricao_inicio": "2026-11-11",
+  "inscricao_fim": "2026-12-14",
+  "isencao_prazo": null,
+  "data_prova": "2027-01-24",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2.0,
+  "salario_min": 1720.7,
+  "salario_max": 7991.27,
+  "taxa_min": 45.0,
+  "taxa_max": 90.0,
+  "cargos": [
+    {
+      "nome": "Agente de Limpeza",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1720.7,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 45.0
+    },
+    {
+      "nome": "Gari",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1720.7,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 45.0
+    },
+    {
+      "nome": "Coveiro",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1720.7,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 45.0
+    },
+    {
+      "nome": "Coletor de Resíduos",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1720.7,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 45.0
+    },
+    {
+      "nome": "Oficial de Manutenção",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 1970.66,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 45.0
+    },
+    {
+      "nome": "Motorista",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino médio completo",
+        "CNH D ou superior"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2436.99,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Mecânico",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2770.56,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Operador de Máquinas",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino médio completo",
+        "CNH D"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2770.56,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Auxiliar de Consultório Dentário",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio",
+        "Curso técnico de ACD",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 1834.6,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Fiscal de Obras e Posturas",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "fiscalização",
+      "requisitos": [
+        "Técnico em Edificações ou superior em Engenharia/Arquitetura",
+        "CNH B"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 4261.72,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Técnico Eletricista",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "operacional",
+      "requisitos": [
+        "Técnico em Elétrica",
+        "CNH B"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2770.56,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Advogado",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "jurídica",
+      "requisitos": [
+        "Superior em Direito",
+        "Registro na OAB",
+        "CNH B"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7991.27,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Analista de Patrimônio",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Gestão de Patrimônio, Administração, Contábeis ou Gestão Financeira"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3900.72,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Assistente Social",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "assistência social",
+      "requisitos": [
+        "Superior em Serviço Social",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 4261.72,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Enfermeiro",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Enfermagem",
+        "Registro no COREN"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5406.7,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Engenheiro Civil",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Superior em Engenharia Civil",
+        "Registro no CREA"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5406.15,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Farmacêutico",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Farmácia",
+        "Registro no CRF"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4261.72,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Fiscal Ambiental",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Superior em Biologia, Ecologia, Engenharia Ambiental ou Direito",
+        "CNH B"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3300.53,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Fiscal Sanitário",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior completo",
+        "CNH B"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3300.53,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Fonoaudiólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Fonoaudiologia",
+        "Curso de extensão em TEA (80h)",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 4261.72,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Psicólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Psicologia",
+        "Registro no CRP"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4261.72,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Terapeuta Ocupacional",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Terapia Ocupacional",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 4261.72,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Tesoureiro",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Contábeis, Economia, Administração ou Engenharia"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 4261.72,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Turismólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Turismo ou Hotelaria",
+        "Registro profissional",
+        "CNH B"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 4261.72,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Professor de Educação Básica",
+      "especialidade": "Inglês",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Licenciatura plena na disciplina"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3847.97,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Professor de Educação Especial",
+      "especialidade": "PEB I Classe Especial",
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Pedagogia ou Normal Superior com habilitação em Educação Especial"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3847.97,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Médico",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Medicina",
+        "Registro no CRM"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 6164.35,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 8,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Médico Ginecologista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Medicina",
+        "Especialização em Ginecologia e Obstetrícia",
+        "Registro no CRM"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 6164.35,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 8,
+      "taxa_inscricao": 90.0
+    },
+    {
+      "nome": "Médico Veterinário",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Medicina Veterinária",
+        "Registro no CRMV"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 4261.72,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Ticket de R$ 630"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 90.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Tapiraí abriu concurso com 24 vagas e cadastro reserva em 29 cargos. Tem cargos do nível fundamental ao superior. Os salários vão de R$ 1.720,70 a R$ 7.991,27. Inscrições até 14/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Empregos públicos pelo regime CLT.",
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

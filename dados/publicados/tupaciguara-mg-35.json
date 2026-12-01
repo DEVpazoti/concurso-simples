@@ -1,0 +1,240 @@
+{
+  "orgao": "Câmara de Tupaciguara",
+  "esfera": "municipal",
+  "municipio": "Tupaciguara",
+  "uf": "MG",
+  "numero_edital": "01/2026",
+  "banca": "IADHED",
+  "site_inscricao": "portal.iadhedconcursos.org",
+  "inscricao_inicio": "2026-11-07",
+  "inscricao_fim": "2026-12-07",
+  "isencao_prazo": null,
+  "data_prova": "2026-12-27",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva",
+    "Prova discursiva",
+    "Prova de títulos"
+  ],
+  "validade_anos": 2,
+  "salario_min": 2569.17,
+  "salario_max": 5627.27,
+  "taxa_min": 60.0,
+  "taxa_max": 120.0,
+  "cargos": [
+    {
+      "nome": "Analista de Comunicação Social",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "assistência social",
+      "requisitos": [
+        "Superior em Comunicação Social"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3131.63,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Assessor Jurídico Parlamentar",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "jurídica",
+      "requisitos": [
+        "Superior em Direito",
+        "Registro na OAB",
+        "1 ano de experiência como advogado",
+        "Pós-graduação em Direito Público"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3552.47,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Assistente de Compras e Licitações Públicas",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2569.17,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Auxiliar de Secretaria",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2569.17,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Contador",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Ciências Contábeis",
+        "Registro no CRC"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3552.47,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Controle Interno",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Superior em Ciências Contábeis, Administração ou Direito"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 4602.95,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Motorista",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental completo",
+        "CNH B ou superior"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2597.44,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Oficial Administrativo",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2597.44,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Procurador Jurídico",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "jurídica",
+      "requisitos": [
+        "Superior em Direito",
+        "Registro na OAB",
+        "2 anos de experiência na área pública",
+        "Especialização em Direito Público"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 5627.27,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 120.0
+    },
+    {
+      "nome": "Secretário do Legislativo",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2597.44,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Câmara de Tupaciguara abriu concurso com 10 vagas em 10 cargos. Tem cargos do nível fundamental ao superior. Os salários vão de R$ 2.569,17 a R$ 5.627,27. Inscrições até 7/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

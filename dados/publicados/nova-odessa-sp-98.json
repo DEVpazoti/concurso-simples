@@ -1,0 +1,47 @@
+{
+  "orgao": "Prefeitura de Nova Odessa",
+  "esfera": "municipal",
+  "municipio": "Nova Odessa",
+  "uf": "SP",
+  "numero_edital": null,
+  "banca": "AVANÇASP",
+  "site_inscricao": null,
+  "inscricao_inicio": "2026-11-06",
+  "inscricao_fim": "2026-12-07",
+  "isencao_prazo": null,
+  "data_prova": "2027-01-31",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 3336.58,
+  "salario_max": 3336.58,
+  "taxa_min": 72.0,
+  "taxa_max": 72.0,
+  "cargos": [
+    {
+      "nome": "Guarda Municipal 3ª Classe",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [],
+      "vagas_total": 6,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3336.58,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 72.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Nova Odessa abriu concurso com 6 vagas e cadastro reserva para Guarda Municipal 3ª Classe. Exige nível médio. O salário é de R$ 3.336,58. Inscrições até 7/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

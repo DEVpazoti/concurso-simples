@@ -1,0 +1,156 @@
+{
+  "orgao": "Prefeitura Municipal da Estância Turística de Guaratinguetá",
+  "esfera": "municipal",
+  "municipio": "Guaratinguetá",
+  "uf": "SP",
+  "numero_edital": "001/2026",
+  "banca": "Fundação VUNESP",
+  "site_inscricao": "www.vunesp.com.br",
+  "inscricao_inicio": "2026-11-16",
+  "inscricao_fim": "2026-12-15",
+  "isencao_prazo": "16 a 20/11/2026 (CadÚnico e outras hipóteses da Lei Municipal 5.767/2025)",
+  "data_prova": "2027-02-21",
+  "local_prova": "Guaratinguetá/SP",
+  "etapas": [
+    "Prova objetiva",
+    "Prova prático-profissional (alguns cargos)",
+    "Avaliação de títulos (alguns cargos)"
+  ],
+  "validade_anos": 2,
+  "salario_min": null,
+  "salario_max": null,
+  "taxa_min": null,
+  "taxa_max": null,
+  "cargos": [
+    {
+      "nome": "Ajudante Geral",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2054.3,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 65.0
+    },
+    {
+      "nome": "Auxiliar de Serviços Gerais",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [
+        "Ensino fundamental"
+      ],
+      "vagas_total": 5,
+      "vagas_pcd": 1,
+      "vagas_negros": 1,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2019.39,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 65.0
+    },
+    {
+      "nome": "Escriturário",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio"
+      ],
+      "vagas_total": 20,
+      "vagas_pcd": 1,
+      "vagas_negros": 4,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2696.78,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Agente de Trânsito",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [
+        "Ensino médio",
+        "CNH categoria A/B"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3172.66,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 44,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Dentista de Saúde da Família",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Odontologia",
+        "Registro no CRO"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 9625.81,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 115.0
+    },
+    {
+      "nome": "Médico Clínico Geral",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Medicina",
+        "Registro no CRM"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 101.52,
+      "salario_tipo": "hora",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 115.0
+    }
+  ],
+  "provas": [],
+  "resumo": "A Prefeitura de Guaratinguetá abriu concurso para 86 cargos, do ensino fundamental ao superior, com mais de 100 vagas. Tem opção para quase todo perfil: ajudante geral, escriturário, agente de trânsito, dentista, médico e muitos outros. A prova é em fevereiro de 2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Gabarito parcial: 6 de 86 cargos conferidos",
+    "PDF obtido de agregador (acheconcursos), não da fonte oficial"
+  ]
+}

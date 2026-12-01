@@ -1,0 +1,360 @@
+{
+  "orgao": "Conselho Regional de Psicologia da 5ª Região",
+  "esfera": "federal",
+  "municipio": null,
+  "uf": "RJ",
+  "numero_edital": "01/2026",
+  "banca": "FGV Conhecimento",
+  "site_inscricao": "conhecimento.fgv.br/crp05",
+  "inscricao_inicio": "2026-11-16",
+  "inscricao_fim": "2026-12-17",
+  "isencao_prazo": null,
+  "data_prova": "2027-02-28",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva",
+    "Prova discursiva",
+    "Avaliação de títulos (nível superior)"
+  ],
+  "validade_anos": 2.0,
+  "salario_min": 3077.42,
+  "salario_max": 7313.35,
+  "taxa_min": 99.0,
+  "taxa_max": 140.0,
+  "cargos": [
+    {
+      "nome": "Técnico Administrativo - Nível Superior",
+      "especialidade": "Sede (Rio de Janeiro)",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Nível superior"
+      ],
+      "vagas_total": 5,
+      "vagas_pcd": null,
+      "vagas_negros": 2,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7313.35,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 140.0
+    },
+    {
+      "nome": "Contador",
+      "especialidade": "Sede (Rio de Janeiro)",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Ciências Contábeis",
+        "Registro no CRC"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7313.35,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 140.0
+    },
+    {
+      "nome": "Técnico - Tecnologia da Informação",
+      "especialidade": "Sede (Rio de Janeiro)",
+      "escolaridade": "superior",
+      "area": "TI",
+      "requisitos": [
+        "Nível superior em TI"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7313.35,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 140.0
+    },
+    {
+      "nome": "Jornalista",
+      "especialidade": "Sede (Rio de Janeiro)",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Jornalismo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7313.35,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 140.0
+    },
+    {
+      "nome": "Psicóloga(o)",
+      "especialidade": "Sede (Rio de Janeiro)",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Psicologia",
+        "Registro no CRP"
+      ],
+      "vagas_total": 8,
+      "vagas_pcd": 1,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 6532.76,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 140.0
+    },
+    {
+      "nome": "Psicóloga(o)",
+      "especialidade": "Subsede Norte e Noroeste Fluminense",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Psicologia",
+        "Registro no CRP"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 6532.76,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 140.0
+    },
+    {
+      "nome": "Psicóloga(o)",
+      "especialidade": "Subsede Serrana",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Psicologia",
+        "Registro no CRP"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 6532.76,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 140.0
+    },
+    {
+      "nome": "Psicóloga(o)",
+      "especialidade": "Subsede Sul Fluminense",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Psicologia",
+        "Registro no CRP"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 6532.76,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 140.0
+    },
+    {
+      "nome": "Psicóloga(o)",
+      "especialidade": "Subsede Baixada Fluminense",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Psicologia",
+        "Registro no CRP"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 6532.76,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 140.0
+    },
+    {
+      "nome": "Psicóloga(o)",
+      "especialidade": "Subsede Leste Fluminense",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Superior em Psicologia",
+        "Registro no CRP"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 6532.76,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 140.0
+    },
+    {
+      "nome": "Agente Administrativo",
+      "especialidade": "Sede (Rio de Janeiro)",
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 4,
+      "vagas_pcd": 1,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3077.42,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 99.0
+    },
+    {
+      "nome": "Agente Administrativo",
+      "especialidade": "Subsede Norte e Noroeste Fluminense",
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3077.42,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 99.0
+    },
+    {
+      "nome": "Agente Administrativo",
+      "especialidade": "Subsede Serrana",
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3077.42,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 99.0
+    },
+    {
+      "nome": "Agente Administrativo",
+      "especialidade": "Subsede Sul Fluminense",
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3077.42,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 99.0
+    },
+    {
+      "nome": "Agente Administrativo",
+      "especialidade": "Subsede Baixada Fluminense",
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3077.42,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 99.0
+    },
+    {
+      "nome": "Agente Administrativo",
+      "especialidade": "Subsede Leste Fluminense",
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3077.42,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 99.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Conselho Regional de Psicologia da 5ª Região abriu concurso com 37 vagas e cadastro reserva em 16 cargos. Tem cargos do nível médio ao superior. Os salários vão de R$ 3.077,42 a R$ 7.313,35. Inscrições até 17/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Emprego público (CLT). Há vagas reservadas também para pessoas negras, indígenas, quilombolas e pessoas trans.",
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

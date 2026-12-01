@@ -1,0 +1,188 @@
+{
+  "_sobre": "Metadados de publicação de cada concurso (não vêm do edital). Chave = nome do arquivo JSON sem extensão. inscricao_url = página do concurso na banca (link direto); null = ainda não encontrado, o site cai no site_inscricao do edital.",
+  "jacarei-defesa-civil-2026": {
+    "inscricao_url": null,
+    "edital_url": "https://www.jacarei.sp.gov.br/wp-content/uploads/2026/05/2.-Edital-de-Abertura-de-Inscricoes-Defesa-Civil-4-2026.pdf",
+    "aviso": null
+  },
+  "sp-gcm-2026": {
+    "inscricao_url": null,
+    "edital_url": "https://prefeitura.sp.gov.br/documents/d/seguranca_urbana/edital-site-vunesp-20-janeiro-pdf",
+    "aviso": "O edital publicado no site da Prefeitura está incompleto e não traz o salário."
+  },
+  "tjsp-oficial-justica-2026": {
+    "inscricao_url": "https://www.vunesp.com.br/TJSP2602",
+    "edital_url": "https://www.vunesp.com.br",
+    "aviso": "Mostrando 7 das 56 regiões com vagas. Confira a lista completa no edital."
+  },
+  "sjc-educacao-2026": {
+    "inscricao_url": "https://conhecimento.fgv.br/concursos/prefsjceducacao25",
+    "edital_url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-sao-jose-dos-campos-educacao-23.01.2026.pdf",
+    "aviso": null
+  },
+  "guaratingueta-geral-2026": {
+    "inscricao_url": null,
+    "edital_url": "https://www.vunesp.com.br",
+    "aviso": "Mostrando 6 dos 86 cargos. Confira a lista completa no edital."
+  },
+  "santa-luzia-mg-6": {
+    "inscricao_url": null,
+    "edital_url": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/10/anexos-edital-01-2026-da-prefeitura-de-santa-luzia-mg.pdf",
+    "aviso": null
+  },
+  "angra-dos-reis-rj-2": {
+    "inscricao_url": null,
+    "edital_url": "https://arquivos.qconcursos.com/f/edital-concurso-gcm-angra-dos-reis-rj-2026.pdf",
+    "aviso": null
+  },
+  "sao-joao-de-meriti-rj-0": {
+    "inscricao_url": null,
+    "edital_url": "https://jcconcursos.com.br/media/uploads/anexos/concurso-sao-joao-de-meriti-rj-edital-1-2026.pdf",
+    "aviso": null
+  },
+  "bocaiuva-mg-9": {
+    "inscricao_url": null,
+    "edital_url": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/09/anexos-edital-01-2026-do-hospital-municipal-dr-gil-alves-mg.pdf",
+    "aviso": null
+  },
+  "patis-mg-11": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/64556/edital.pdf",
+    "aviso": null
+  },
+  "alvinopolis-mg-10": {
+    "inscricao_url": null,
+    "edital_url": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/09/edital-01-2026-da-prefeitura-de-alvinopolis-mg.pdf",
+    "aviso": null
+  },
+  "saquarema-rj-1": {
+    "inscricao_url": null,
+    "edital_url": "https://dhg1h5j42swfq.cloudfront.net/2026/11/10175003/concurso-saquarema-saude.pdf",
+    "aviso": null
+  },
+  "paraguacu-mg-13": {
+    "inscricao_url": null,
+    "edital_url": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/10/edital-01-2026-da-prefeitura-de-paraguacu-mg.pdf",
+    "aviso": null
+  },
+  "sp-aguas-agencia-de-aguas-do-estado-de-sao-paulo-sp-55": {
+    "inscricao_url": "https://conhecimento.fgv.br/concursos/spaguas26",
+    "edital_url": "https://jcconcursos.com.br/media/uploads/anexos/concurso-sp-aguas-edital-1-2026.pdf",
+    "aviso": null
+  },
+  "luislandia-mg-17": {
+    "inscricao_url": null,
+    "edital_url": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/10/anexos-edital-001-2026-da-prefeitura-de-luislandia-mg.pdf",
+    "aviso": null
+  },
+  "lagoa-santa-mg-19": {
+    "inscricao_url": null,
+    "edital_url": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/10/anexos-edital-01-2026-da-prefeitura-de-lagoa-santa-mg.pdf",
+    "aviso": null
+  },
+  "santa-rita-de-jacutinga-mg-20": {
+    "inscricao_url": null,
+    "edital_url": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/11/anexos-edital-01-2026-prefeitur.santa-rita-de-jacutinga-mg.pdf",
+    "aviso": null
+  },
+  "companhia-ambiental-do-estado-de-sao-paulo-sp-59": {
+    "inscricao_url": null,
+    "edital_url": "https://arquivos.qconcursos.com/f/edital-1-2026-concurso-cetesb-sp.pdf",
+    "aviso": null
+  },
+  "campinas-sp-62": {
+    "inscricao_url": "https://www.vunesp.com.br/PCAM2602",
+    "edital_url": "https://www.apostilasopcao.com.br/blog/wp-content/uploads/2026/11/PCAM2602_224_20261111095051.pdf.pdf",
+    "aviso": null
+  },
+  "inhapim-mg-7": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/65098/edital-concurso-prefeitura-de-inhapim-mg-01-2026.pdf",
+    "aviso": null
+  },
+  "belo-horizonte-mg-12": {
+    "inscricao_url": null,
+    "edital_url": "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/educacao/oportunidades-de-trabalho/edital-smed-n-001_20026.pdf",
+    "aviso": null
+  },
+  "nova-ponte-mg-16": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/65320/edital.pdf",
+    "aviso": null
+  },
+  "jandira-sp-54": {
+    "inscricao_url": null,
+    "edital_url": "https://dhg1h5j42swfq.cloudfront.net/2026/11/06143213/edital-concurso-prefeitura-jandira-01-2026-estrategia-concursos.pdf",
+    "aviso": null
+  },
+  "conselho-regional-de-psicologia-da-5-regiao-rj-5": {
+    "inscricao_url": "https://conhecimento.fgv.br/crp05",
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/65213/edital-concurso-crp-5-01-2026.pdf",
+    "aviso": null
+  },
+  "sao-goncalo-rj-4": {
+    "inscricao_url": null,
+    "edital_url": "https://www.editorasolucao.com.br/blog/wp-content/uploads/2026/09/Concurso-Guarda-de-Sao-Goncalo-RJ-Edital.pdf",
+    "aviso": null
+  },
+  "catigua-sp-74": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/65256/edital.pdf",
+    "aviso": null
+  },
+  "santo-andre-sp-66": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/65108/edital-ufabc-53-2026.pdf",
+    "aviso": null
+  },
+  "cerquilho-sp-75": {
+    "inscricao_url": null,
+    "edital_url": "https://dhg1h5j42swfq.cloudfront.net/2026/11/09101556/edital-concurso-prefeitura-cerquilho-2026-estrategia-concursos.pdf",
+    "aviso": null
+  },
+  "tapirai-sp-80": {
+    "inscricao_url": null,
+    "edital_url": "https://www.editorasolucao.com.br/blog/wp-content/uploads/2026/11/Edital-Concurso-Prefeitura-de-Tapirai-SP.pdf",
+    "aviso": null
+  },
+  "itauna-mg-39": {
+    "inscricao_url": null,
+    "edital_url": "https://www.apostilasopcao.com.br/blog/wp-content/uploads/2026/11/00-EDITAL-No-01-2026-CONCURSO_AGENTE-TRANS.-ITAUNA-MG-FINAL.pdf",
+    "aviso": null
+  },
+  "caxambu-mg-41": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/64907/edital.pdf",
+    "aviso": null
+  },
+  "salto-da-divisa-mg-27": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/64624/edital.pdf",
+    "aviso": null
+  },
+  "santa-rita-do-sapucai-mg-33": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/64935/edital-saiu.pdf",
+    "aviso": null
+  },
+  "tupaciguara-mg-35": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/64293/edital.pdf",
+    "aviso": null
+  },
+  "capela-nova-mg-49": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/64785/edital.pdf",
+    "aviso": null
+  },
+  "coronel-xavier-chaves-mg-50": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/65002/edtial-coronel-xavier-chaves-mg.pdf",
+    "aviso": null
+  },
+  "serranos-mg-51": {
+    "inscricao_url": null,
+    "edital_url": "https://www.acheconcursos.com.br/imagens/anexo/64608/edital.pdf",
+    "aviso": null
+  }
+}

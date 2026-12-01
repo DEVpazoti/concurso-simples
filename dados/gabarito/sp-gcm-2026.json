@@ -1,0 +1,61 @@
+{
+  "orgao": "Prefeitura de São Paulo - Secretaria Municipal de Segurança Urbana",
+  "esfera": "municipal",
+  "municipio": "São Paulo",
+  "uf": "SP",
+  "numero_edital": null,
+  "banca": "Fundação VUNESP",
+  "site_inscricao": "www.vunesp.com.br",
+  "inscricao_inicio": "2026-01-29",
+  "inscricao_fim": "2026-03-03",
+  "isencao_prazo": "29/01/2026 a 30/01/2026, para renda familiar per capita até o piso salarial paulista",
+  "data_prova": null,
+  "local_prova": "São Paulo/SP",
+  "etapas": [
+    "Prova objetiva",
+    "Dissertativa (redação)",
+    "Teste de Aptidão Física",
+    "Avaliação psicológica"
+  ],
+  "validade_anos": null,
+  "salario_min": null,
+  "salario_max": null,
+  "taxa_min": null,
+  "taxa_max": null,
+  "cargos": [
+    {
+      "nome": "Guarda Civil Metropolitano - 3ª Classe",
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [
+        "Ensino médio completo",
+        "CNH entre as categorias B e E",
+        "Idade entre 18 e 30 anos",
+        "Altura mínima 1,60 m (homens) e 1,55 m (mulheres)"
+      ],
+      "vagas_total": 500,
+      "vagas_pcd": 25,
+      "vagas_negros": 100,
+      "cadastro_reserva": false,
+      "salario": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 98.0,
+      "especialidade": null,
+      "vagas_por_local": [],
+      "salario_tipo": "nao_informado",
+      "salario_observacao": null
+    }
+  ],
+  "provas": [],
+  "resumo": "A Prefeitura de São Paulo abriu 500 vagas para Guarda Civil Metropolitano, com exigência de ensino médio e idade entre 18 e 30 anos. O edital publicado no site da Prefeitura não traz o salário.",
+  "campos_ausentes": [
+    "salario",
+    "data_prova",
+    "conteudo_programatico",
+    "validade"
+  ],
+  "alertas": [
+    "O PDF tem só 8 páginas e termina no Capítulo 3: é uma versão incompleta do edital"
+  ]
+}

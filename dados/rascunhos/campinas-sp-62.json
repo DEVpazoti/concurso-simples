@@ -1,0 +1,47 @@
+{
+  "orgao": "Prefeitura de Campinas",
+  "esfera": "municipal",
+  "municipio": "Campinas",
+  "uf": "SP",
+  "numero_edital": null,
+  "banca": "Fundação VUNESP",
+  "site_inscricao": null,
+  "inscricao_inicio": "2026-11-25",
+  "inscricao_fim": "2027-01-08",
+  "isencao_prazo": null,
+  "data_prova": "2027-03-21",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 3796.61,
+  "salario_max": 3796.61,
+  "taxa_min": 67.9,
+  "taxa_max": 67.9,
+  "cargos": [
+    {
+      "nome": "Guarda Municipal 3ª Classe",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [],
+      "vagas_total": 100,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3796.61,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 67.9
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Campinas abriu concurso com 100 vagas para Guarda Municipal 3ª Classe. Exige nível médio. O salário é de R$ 3.796,61. Inscrições até 8/1/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}
