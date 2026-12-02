@@ -1,0 +1,47 @@
+{
+  "orgao": "Fundação Santo André",
+  "esfera": "municipal",
+  "municipio": null,
+  "uf": "SP",
+  "numero_edital": null,
+  "banca": null,
+  "site_inscricao": null,
+  "inscricao_inicio": "2026-11-04",
+  "inscricao_fim": "2026-12-09",
+  "isencao_prazo": null,
+  "data_prova": "2027-01-27",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 2215.41,
+  "salario_max": 2215.41,
+  "taxa_min": 100.0,
+  "taxa_max": 100.0,
+  "cargos": [
+    {
+      "nome": "Analista Administrativo Acadêmico",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2215.41,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 100.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Fundação Santo André abriu concurso com 1 vagas e cadastro reserva para Analista Administrativo Acadêmico. Exige nível superior. O salário é de R$ 2.215,41. Inscrições até 9/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

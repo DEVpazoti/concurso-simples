@@ -13,6 +13,8 @@ Formato de dados/conferencia/<slug-do-rascunho>.tsv:
       requisitos e benefícios separados por ;     obs = salario_observacao
     Linhas "@prova|cargos(;)|questoes|horas|nota_minima|disciplina:questoes;disciplina:questoes"
 
+Concurso novo (sem rascunho): ponha no cabeçalho orgao, esfera, uf e municipio.
+
 Saída: dados/conferidos/<slug>.json (Concurso validado) e o link do edital em dados/fontes.json.
 """
 
@@ -47,12 +49,27 @@ def lista(v: str) -> list[str]:
     return [x.strip() for x in v.split(";") if x.strip()]
 
 
+def novo_concurso(slug: str, meta: dict[str, list[str]]) -> dict:
+    """Concurso achado direto pelo edital (sem rascunho de notícia): o cabeçalho do .tsv
+    precisa trazer orgao, esfera (municipal/estadual/federal), uf e, se houver, municipio."""
+    faltam = [k for k in ("orgao", "esfera", "uf") if k not in meta]
+    if faltam:
+        raise SystemExit(f"{slug}: sem rascunho e sem {', '.join(faltam)} no cabeçalho")
+    return {
+        "orgao": meta["orgao"][-1], "esfera": meta["esfera"][-1], "uf": meta["uf"][-1],
+        "municipio": meta.get("municipio", [None])[-1] or None,
+        "numero_edital": None, "banca": None, "site_inscricao": None, "inscricao_inicio": None,
+        "inscricao_fim": None, "isencao_prazo": None, "data_prova": None, "local_prova": None,
+        "etapas": [], "validade_anos": None, "salario_min": None, "salario_max": None,
+        "taxa_min": None, "taxa_max": None, "cargos": [], "provas": [], "resumo": "",
+        "campos_ausentes": [], "alertas": [],
+    }
+
+
 def aplicar(tsv: Path) -> Path:
     slug = tsv.stem
     rascunho = RAIZ / "dados" / "rascunhos" / f"{slug}.json"
     d = json.loads(rascunho.read_text(encoding="utf-8")) if rascunho.exists() else None
-    if d is None:
-        raise SystemExit(f"rascunho não encontrado para {slug}")
     meta: dict[str, list[str]] = {}
     cargos, provas = [], []
     for linha in tsv.read_text(encoding="utf-8").splitlines():
@@ -72,6 +89,8 @@ def aplicar(tsv: Path) -> Path:
             provas.append({"cargos": lista(cs) or ["todos"], "total_questoes": inteiro(q), "duracao_horas": num(h),
                            "nota_minima": nota.strip() or None, "disciplinas": disciplinas})
             continue
+        if d is None:
+            d = novo_concurso(slug, meta)
         p = (linha.split("|") + [""] * 14)[:14]
         nome, esp, esc, vagas, pcd, neg, cr, sal, tipo, carga, taxa, req, obs, ben = p
         salario = num(sal)

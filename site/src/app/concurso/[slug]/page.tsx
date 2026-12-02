@@ -12,8 +12,11 @@ import {
   IconePessoas,
   IconeRelogio,
 } from "@/components/Icones";
+import { Compartilhar } from "@/components/Compartilhar";
+import { FiltroCargos } from "@/components/FiltroCargos";
 import { SeloSituacao } from "@/components/SeloSituacao";
-import { ESTADOS } from "@/lib/estados";
+import { ESTADOS, slugCidade } from "@/lib/estados";
+import { URL_SITE } from "@/lib/site";
 import {
   ROTULO_ESCOLARIDADE,
   buscarConcurso,
@@ -44,7 +47,13 @@ export async function generateMetadata({ params }: PageProps<"/concurso/[slug]">
   const { slug } = await params;
   const c = buscarConcurso(slug);
   if (!c) return {};
-  return { title: `${c.orgao}${c.numero_edital ? ` — Edital ${c.numero_edital}` : ""}`, description: c.resumo };
+  const titulo = `${c.orgao}${c.numero_edital ? ` — Edital ${c.numero_edital}` : ""}`;
+  return {
+    title: titulo,
+    description: c.resumo,
+    alternates: { canonical: `/concurso/${c.slug}` },
+    openGraph: { title: titulo, description: c.resumo, type: "article", locale: "pt_BR" },
+  };
 }
 
 function faixaTaxa(c: Concurso): string {
@@ -219,14 +228,42 @@ export default async function PaginaConcurso({ params }: PageProps<"/concurso/[s
   const local = c.municipio ? `${c.municipio} - ${c.uf}` : c.esfera === "federal" ? "Federal" : `Estadual · ${c.uf}`;
   const estado = ESTADOS.find((e) => e.sigla === c.uf);
   const niveis = textoNiveis(c.cargos);
+  const trilha = [
+    { nome: "Início", href: "/" },
+    ...(estado ? [{ nome: estado.nome, href: `/${estado.slug}` }] : []),
+    ...(estado && c.municipio ? [{ nome: c.municipio, href: `/${estado.slug}/${slugCidade(c.municipio)}` }] : []),
+    { nome: c.orgao, href: `/concurso/${c.slug}` },
+  ];
+  const dadosEstruturados = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: trilha.map((t, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: t.nome,
+      item: `${URL_SITE}${t.href === "/" ? "" : t.href}`,
+    })),
+  };
+  const cartoes = c.cargos.map((cargo, i) => <CartaoCargo key={i} cargo={cargo} />);
 
   return (
     <article>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(dadosEstruturados).replace(/</g, "\\u003c") }}
+      />
       <section className="bg-gradient-to-b from-emerald-800 to-emerald-700 text-white">
         <div className="mx-auto max-w-5xl px-4 pt-6 pb-20">
-          <Link href={estado ? `/${estado.slug}` : "/"} className="text-sm text-emerald-100 hover:text-white">
-            ← Concursos {estado ? estado.preposicao : ""}
-          </Link>
+          <nav aria-label="Você está em" className="flex flex-wrap items-center gap-1.5 text-sm text-emerald-100">
+            {trilha.slice(0, -1).map((t, i) => (
+              <span key={t.href} className="flex items-center gap-1.5">
+                {i > 0 && <span aria-hidden>›</span>}
+                <Link href={t.href} className="hover:text-white hover:underline">
+                  {t.nome}
+                </Link>
+              </span>
+            ))}
+          </nav>
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <SeloSituacao situacao={sit} />
             <span className="text-sm font-medium text-emerald-50">{frasePrazo(c, hoje)}</span>
@@ -265,11 +302,18 @@ export default async function PaginaConcurso({ params }: PageProps<"/concurso/[s
 
             <section>
               <h2 className="text-xl font-bold">{c.cargos.length === 1 ? "Cargo" : `Cargos (${c.cargos.length})`}</h2>
-              <ul className="mt-4 space-y-3">
-                {c.cargos.map((cargo) => (
-                  <CartaoCargo key={nomeCargo(cargo)} cargo={cargo} />
-                ))}
-              </ul>
+              {c.cargos.length > 8 ? (
+                <FiltroCargos
+                  itens={c.cargos.map((x) => ({
+                    texto: [nomeCargo(x), x.area, ...x.requisitos].join(" "),
+                    escolaridade: x.escolaridade,
+                  }))}
+                >
+                  {cartoes}
+                </FiltroCargos>
+              ) : (
+                <ul className="mt-4 space-y-3">{cartoes}</ul>
+              )}
             </section>
 
             {c.etapas.length > 0 && (
@@ -335,7 +379,7 @@ export default async function PaginaConcurso({ params }: PageProps<"/concurso/[s
             )}
           </div>
 
-          <aside className="lg:sticky lg:top-6 lg:self-start">
+          <aside className="order-first lg:sticky lg:top-6 lg:order-none lg:self-start">
             <div className="space-y-5 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-zinc-200">
               <BotaoInscricao c={c} sit={sit} />
               {c.edital_url && (
@@ -367,6 +411,13 @@ export default async function PaginaConcurso({ params }: PageProps<"/concurso/[s
                   <p className="mt-1">{c.isencao_prazo}</p>
                 </div>
               )}
+              <div className="border-t border-zinc-100 pt-5">
+                <p className="mb-2 text-sm font-semibold text-zinc-900">Conhece alguém que vai prestar?</p>
+                <Compartilhar
+                  titulo={`${c.orgao}: ${destaqueSalario(c.cargos, c)} · ${formatarVagas(totalVagas(c.cargos), c.cargos.some((x) => x.cadastro_reserva))}`}
+                  caminho={`/concurso/${c.slug}`}
+                />
+              </div>
             </div>
           </aside>
         </div>

@@ -1,0 +1,426 @@
+{
+  "orgao": "Prefeitura de Anchieta",
+  "esfera": "municipal",
+  "municipio": "Anchieta",
+  "uf": "ES",
+  "numero_edital": "002/2026",
+  "banca": "IDCAP",
+  "site_inscricao": "www.idcap.org.br",
+  "inscricao_inicio": "2026-11-18",
+  "inscricao_fim": "2026-12-14",
+  "isencao_prazo": "Pedido de isenção de 18 a 19/11/2026 (encerrado).",
+  "data_prova": "2027-02-21",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva"
+  ],
+  "validade_anos": 2,
+  "salario_min": 4083.53,
+  "salario_max": 7362.5,
+  "taxa_min": 80.0,
+  "taxa_max": 100.0,
+  "cargos": [
+    {
+      "nome": "Fiscal do Meio Ambiente",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "fiscalização",
+      "requisitos": [
+        "Ensino médio com curso técnico em Meio Ambiente"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4083.53,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Técnico de Tecnologia da Informação",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "TI",
+      "requisitos": [
+        "Ensino médio com curso técnico em Informática"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4083.53,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Técnico em Agrimensura",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "engenharia",
+      "requisitos": [
+        "Curso técnico em Agrimensura ou Geoprocessamento",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4083.53,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Técnico em Agropecuária",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "administrativa",
+      "requisitos": [
+        "Curso técnico em Agropecuária",
+        "Registro no CRTA"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4083.53,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Técnico em Segurança do Trabalho",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "segurança",
+      "requisitos": [
+        "Curso técnico em Segurança do Trabalho",
+        "Registro profissional"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4083.53,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Analista Ambiental",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Graduação em Biologia, Agronomia, Engenharia Ambiental ou Florestal",
+        "Registro no conselho quando exigido"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Analista em Tecnologia da Informação",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "TI",
+      "requisitos": [
+        "Graduação em Sistemas de Informação, Ciência da Computação ou Engenharia de Software"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7362.5,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Assistente Social",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "assistência social",
+      "requisitos": [
+        "Graduação em Serviço Social",
+        "Registro no conselho"
+      ],
+      "vagas_total": 6,
+      "vagas_pcd": 1,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Auditor de Controle Interno",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Graduação em Contábeis, Administração, Direito, Engenharia ou Economia"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Bibliotecário",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [
+        "Graduação em Biblioteconomia",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Biólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Graduação em Ciências Biológicas",
+        "Registro no conselho"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Contador",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Graduação em Ciências Contábeis",
+        "Registro no CRC"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Engenheiro",
+      "especialidade": "Civil",
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Graduação em Engenharia Civil",
+        "Registro no CREA"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7362.5,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Engenheiro de Segurança do Trabalho",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "segurança",
+      "requisitos": [
+        "Graduação em Engenharia",
+        "Especialização em Engenharia de Segurança do Trabalho",
+        "Registro no CREA"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7362.5,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Fisioterapeuta",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Graduação em Fisioterapia",
+        "Registro no conselho"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Fonoaudiólogo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Graduação em Fonoaudiologia",
+        "Registro no conselho"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Médico Veterinário",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Graduação em Medicina Veterinária",
+        "Registro no CRMV"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Nutricionista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Graduação em Nutrição",
+        "Registro no CRN"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Terapeuta Ocupacional",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Graduação em Terapia Ocupacional",
+        "Registro no conselho"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 100.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Anchieta abriu concurso com 33 vagas e cadastro reserva em 19 cargos. Tem cargos do nível técnico ao superior. Os salários vão de R$ 4.083,53 a R$ 7.362,50. Inscrições até 14/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

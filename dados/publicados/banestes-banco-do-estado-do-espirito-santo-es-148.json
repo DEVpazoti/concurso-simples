@@ -1,0 +1,239 @@
+{
+  "orgao": "Banestes - Banco do Estado do Espírito Santo",
+  "esfera": "estadual",
+  "municipio": null,
+  "uf": "ES",
+  "numero_edital": "01/2027",
+  "banca": "Fundação Carlos Chagas",
+  "site_inscricao": "www.concursosfcc.com.br",
+  "inscricao_inicio": "2026-11-12",
+  "inscricao_fim": "2026-12-11",
+  "isencao_prazo": null,
+  "data_prova": "2027-02-21",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 4936.44,
+  "salario_max": 6393.38,
+  "taxa_min": 87.0,
+  "taxa_max": 87.0,
+  "cargos": [
+    {
+      "nome": "Analista Econômico-Financeiro",
+      "especialidade": "Gestão Contábil",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Ciências Contábeis",
+        "Registro no órgão competente"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4936.44,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Inclui gratificação de 25% de convenção coletiva. Cadastro reserva de 50",
+      "beneficios": [
+        "Auxílio-refeição de R$ 1.283,04",
+        "Auxílio cesta-alimentação de R$ 1.045,64",
+        "Auxílio-creche de R$ 733,60",
+        "Participação nos lucros",
+        "Plano de saúde e odontológico"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 87.0
+    },
+    {
+      "nome": "Analista Econômico-Financeiro",
+      "especialidade": "Gestão Financeira",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Administração, Economia, Matemática ou Engenharia"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4936.44,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Inclui gratificação de 25% de convenção coletiva. Cadastro reserva de 50",
+      "beneficios": [
+        "Auxílio-refeição de R$ 1.283,04",
+        "Auxílio cesta-alimentação de R$ 1.045,64",
+        "Auxílio-creche de R$ 733,60",
+        "Participação nos lucros",
+        "Plano de saúde e odontológico"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 87.0
+    },
+    {
+      "nome": "Analista Econômico-Financeiro",
+      "especialidade": "Gestão Estatística",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Estatística"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4936.44,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Inclui gratificação de 25% de convenção coletiva. Cadastro reserva de 30",
+      "beneficios": [
+        "Auxílio-refeição de R$ 1.283,04",
+        "Auxílio cesta-alimentação de R$ 1.045,64",
+        "Auxílio-creche de R$ 733,60",
+        "Participação nos lucros",
+        "Plano de saúde e odontológico"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 87.0
+    },
+    {
+      "nome": "Analista de Tecnologia da Informação",
+      "especialidade": "Desenvolvimento de Sistemas",
+      "escolaridade": "superior",
+      "area": "TI",
+      "requisitos": [
+        "Superior em área de TI (lista no edital)"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 6393.38,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Inclui gratificação de 25% de convenção coletiva. Cadastro reserva de 440",
+      "beneficios": [
+        "Auxílio-refeição de R$ 1.283,04",
+        "Auxílio cesta-alimentação de R$ 1.045,64",
+        "Auxílio-creche de R$ 733,60",
+        "Participação nos lucros",
+        "Plano de saúde e odontológico"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 87.0
+    },
+    {
+      "nome": "Analista de Tecnologia da Informação",
+      "especialidade": "Suporte e Infraestrutura",
+      "escolaridade": "superior",
+      "area": "TI",
+      "requisitos": [
+        "Superior em área de TI (lista no edital)"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 6393.38,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Inclui gratificação de 25% de convenção coletiva. Cadastro reserva de 15",
+      "beneficios": [
+        "Auxílio-refeição de R$ 1.283,04",
+        "Auxílio cesta-alimentação de R$ 1.045,64",
+        "Auxílio-creche de R$ 733,60",
+        "Participação nos lucros",
+        "Plano de saúde e odontológico"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 87.0
+    },
+    {
+      "nome": "Analista de Tecnologia da Informação",
+      "especialidade": "Segurança da Informação",
+      "escolaridade": "superior",
+      "area": "segurança",
+      "requisitos": [
+        "Superior em área de TI (lista no edital)"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 6393.38,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Inclui gratificação de 25% de convenção coletiva. Cadastro reserva de 20",
+      "beneficios": [
+        "Auxílio-refeição de R$ 1.283,04",
+        "Auxílio cesta-alimentação de R$ 1.045,64",
+        "Auxílio-creche de R$ 733,60",
+        "Participação nos lucros",
+        "Plano de saúde e odontológico"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 87.0
+    },
+    {
+      "nome": "Assistente Social",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "assistência social",
+      "requisitos": [
+        "Superior em Serviço Social",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4936.44,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Inclui gratificação de 25% de convenção coletiva. Cadastro reserva de 10",
+      "beneficios": [
+        "Auxílio-refeição de R$ 1.283,04",
+        "Auxílio cesta-alimentação de R$ 1.045,64",
+        "Auxílio-creche de R$ 733,60",
+        "Participação nos lucros",
+        "Plano de saúde e odontológico"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 87.0
+    },
+    {
+      "nome": "Analista de Comunicação",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Comunicação Social (Jornalismo, Publicidade, RTV, Cinema, Relações Públicas ou Marketing)"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4936.44,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Inclui gratificação de 25% de convenção coletiva. Cadastro reserva de 10",
+      "beneficios": [
+        "Auxílio-refeição de R$ 1.283,04",
+        "Auxílio cesta-alimentação de R$ 1.045,64",
+        "Auxílio-creche de R$ 733,60",
+        "Participação nos lucros",
+        "Plano de saúde e odontológico"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 87.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Banestes - Banco do Estado do Espírito Santo abriu concurso com vagas em cadastro reserva em 8 cargos. Exige nível superior. Os salários vão de R$ 4.936,44 a R$ 6.393,38. Inscrições até 11/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Somente cadastro de reserva; contratação pela CLT em Vitória/ES.",
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

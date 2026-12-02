@@ -93,7 +93,13 @@ npm run dev        # abre em http://localhost:3010
 - Todo `git push` na `main` publica sozinho. Fluxo para atualizar dados: `npm run dados` em `site/`, commit, push.
 - Variável na Vercel: `NEXT_PUBLIC_URL_SITE=https://concurso-simples.vercel.app` (troque quando tiver domínio próprio).
 
-## Dados atuais do site (01/12/2026)
+## Dados atuais do site (02/12/2026)
+- **145 concursos**: SP 82, MG 49, ES 8, RJ 6. **44 conferidos no edital** (MG 19, SP 13, ES 6, RJ 6); o resto é resumo preliminar.
+- Espírito Santo entrou em 02/12/2026 (78 municípios do IBGE). Muqui está suspenso pela prefeitura: aparece sem datas e com aviso.
+- Concurso novo direto do edital (sem notícia): crie `dados/conferencia/<slug>.tsv` com `# orgao=`, `# esfera=`, `# uf=` e `# municipio=` no cabeçalho.
+- Descoberta: a lista do agregador é só para achar concursos; `dados/descoberta/sel.json` e `textos.json` ficam fora do git.
+
+## Dados de 01/12/2026 (histórico)
 - **98 concursos**: SP 53, MG 39, RJ 6, com cerca de 15 mil vagas e 1.960 cargos.
 - **5 conferidos no edital** (`dados/gabarito/`) e **93 montados de resumos de notícia** (`dados/rascunhos/`), que aparecem no site como "Resumo preliminar · confira no edital".
 - Como foi feito, sem custo:

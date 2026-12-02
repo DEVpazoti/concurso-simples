@@ -1,0 +1,47 @@
+{
+  "orgao": "Universidade de São Paulo",
+  "esfera": "estadual",
+  "municipio": null,
+  "uf": "SP",
+  "numero_edital": null,
+  "banca": "Fuvest",
+  "site_inscricao": null,
+  "inscricao_inicio": "2026-11-11",
+  "inscricao_fim": "2026-12-02",
+  "isencao_prazo": null,
+  "data_prova": null,
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": null,
+  "salario_min": 11778.84,
+  "salario_max": 11778.84,
+  "taxa_min": 250.0,
+  "taxa_max": 250.0,
+  "cargos": [
+    {
+      "nome": "Professor de Ensino Fundamental e Médio (Ensino Fundamental Polivalente)",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "educação",
+      "requisitos": [],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 11778.84,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 250.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Universidade de São Paulo abriu concurso com 2 vagas para Professor de Ensino Fundamental e Médio (Ensino Fundamental Polivalente). Exige nível superior. O salário é de R$ 11.778,84. Inscrições até 2/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

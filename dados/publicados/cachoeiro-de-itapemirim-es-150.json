@@ -1,0 +1,211 @@
+{
+  "orgao": "Câmara de Cachoeiro de Itapemirim",
+  "esfera": "municipal",
+  "municipio": "Cachoeiro de Itapemirim",
+  "uf": "ES",
+  "numero_edital": "001/2026",
+  "banca": "Instituto ACCESS",
+  "site_inscricao": "www.access.org.br",
+  "inscricao_inicio": "2026-11-10",
+  "inscricao_fim": "2026-12-17",
+  "isencao_prazo": "Pedido de isenção em 10 e 11/11/2026 (encerrado).",
+  "data_prova": "2027-02-28",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva",
+    "Prova discursiva",
+    "Avaliação de títulos"
+  ],
+  "validade_anos": 2.0,
+  "salario_min": 3412.5,
+  "salario_max": 7046.62,
+  "taxa_min": 60.0,
+  "taxa_max": 100.0,
+  "cargos": [
+    {
+      "nome": "Procurador Legislativo",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "jurídica",
+      "requisitos": [
+        "Superior em Direito",
+        "Registro na OAB"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 7046.62,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 1.314,82"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Auditor Interno Público",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Superior em Ciências Contábeis",
+        "Registro no CRC"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3675.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 1.314,82"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Analista Legislativo",
+      "especialidade": "Contabilidade",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Ciências Contábeis",
+        "Registro no CRC"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3675.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 1.314,82"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Analista Legislativo",
+      "especialidade": "Financeiro",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Ciências Contábeis, Administração, Economia ou Engenharia"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3412.5,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 1.314,82"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Analista Legislativo",
+      "especialidade": "Recursos Humanos",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Ciências Contábeis, Administração ou Gestão de RH (tecnólogo)"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3412.5,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 1.314,82"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Analista Legislativo",
+      "especialidade": "Comunicação",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior em Jornalismo, Publicidade e Propaganda, Marketing ou Relações Públicas"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3412.5,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 1.314,82"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Analista Legislativo",
+      "especialidade": "Direito",
+      "escolaridade": "superior",
+      "area": "jurídica",
+      "requisitos": [
+        "Superior em Direito"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3412.5,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 1.314,82"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 60.0
+    },
+    {
+      "nome": "Analista Legislativo",
+      "especialidade": "Geral",
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [
+        "Superior completo em qualquer área"
+      ],
+      "vagas_total": 5,
+      "vagas_pcd": 1,
+      "vagas_negros": 1,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3412.5,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [
+        "Auxílio-alimentação de R$ 1.314,82"
+      ],
+      "carga_horaria_semanal": 30,
+      "taxa_inscricao": 60.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Câmara de Cachoeiro de Itapemirim abriu concurso com 15 vagas em 8 cargos. Exige nível superior. Os salários vão de R$ 3.412,50 a R$ 7.046,62. Inscrições até 17/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

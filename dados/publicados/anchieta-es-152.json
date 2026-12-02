@@ -1,0 +1,389 @@
+{
+  "orgao": "Prefeitura de Anchieta",
+  "esfera": "municipal",
+  "municipio": "Anchieta",
+  "uf": "ES",
+  "numero_edital": "003/2026",
+  "banca": "IDCAP",
+  "site_inscricao": "www.idcap.org.br",
+  "inscricao_inicio": "2026-11-18",
+  "inscricao_fim": "2026-12-14",
+  "isencao_prazo": null,
+  "data_prova": "2027-02-28",
+  "local_prova": null,
+  "etapas": [
+    "Prova objetiva"
+  ],
+  "validade_anos": 2,
+  "salario_min": 3500.0,
+  "salario_max": 14000.0,
+  "taxa_min": 80.0,
+  "taxa_max": 100.0,
+  "cargos": [
+    {
+      "nome": "Agente de Combate a Endemias",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "saúde",
+      "requisitos": [
+        "Ensino médio completo",
+        "Curso introdutório de formação inicial (40h)"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3500.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Técnico de Enfermagem",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "saúde",
+      "requisitos": [
+        "Curso técnico em Enfermagem",
+        "Registro no COREN"
+      ],
+      "vagas_total": 5,
+      "vagas_pcd": 1,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4500.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Técnico de Enfermagem Plantonista",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "saúde",
+      "requisitos": [
+        "80"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4500.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Curso técnico em Enfermagem;Registro no COREN",
+      "beneficios": [
+        "Plantão 24/96h ou 12/60h (180h por mês)"
+      ],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": null
+    },
+    {
+      "nome": "Técnico de Imobilização Ortopédica",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "saúde",
+      "requisitos": [
+        "Curso técnico em Imobilização Ortopédica"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4500.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Técnico de Laboratório",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "saúde",
+      "requisitos": [
+        "Curso técnico em Análises Clínicas ou Patologia Clínica",
+        "Registro no conselho"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4500.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Técnico em Saúde Bucal",
+      "especialidade": null,
+      "escolaridade": "tecnico",
+      "area": "saúde",
+      "requisitos": [
+        "Curso técnico em Saúde Bucal"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4500.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 80.0
+    },
+    {
+      "nome": "Dentista",
+      "especialidade": "Especialista 20h",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Graduação em Odontologia",
+        "Título de especialista na área",
+        "Registro no CRO"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 3750.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Dentista",
+      "especialidade": "Especialista 40h",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Graduação em Odontologia",
+        "Título de especialista na área",
+        "Registro no CRO"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7500.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Enfermeiro",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Graduação em Enfermagem",
+        "Registro no COREN"
+      ],
+      "vagas_total": 3,
+      "vagas_pcd": null,
+      "vagas_negros": 1,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Enfermeiro Plantonista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Graduação em Enfermagem",
+        "Registro no COREN"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Plantão 24/96h ou 12/60h (180h por mês)",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Farmacêutico",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Graduação em Farmácia",
+        "Registro no CRF"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Farmacêutico Plantonista",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Graduação em Farmácia",
+        "Registro no CRF"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 5600.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Plantão 12/60h ou 12/36h (180h por mês)",
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Médico Especialista",
+      "especialidade": "Cardiologia",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Medicina com residência e título de especialista",
+        "Registro no CRM"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7750.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Médico Clínico",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Medicina",
+        "Especialização em Saúde da Família e Comunidade",
+        "Registro no CRM"
+      ],
+      "vagas_total": 2,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 14000.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Médico Especialista",
+      "especialidade": "Ginecologia",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Medicina com residência e título de especialista",
+        "Registro no CRM"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7750.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Médico Especialista",
+      "especialidade": "Ortopedia",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Medicina com residência e título de especialista",
+        "Registro no CRM"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7750.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 100.0
+    },
+    {
+      "nome": "Médico Especialista",
+      "especialidade": "Pediatria",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Medicina com residência e título de especialista",
+        "Registro no CRM"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 7750.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [],
+      "carga_horaria_semanal": 20,
+      "taxa_inscricao": 100.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Anchieta abriu concurso com 25 vagas e cadastro reserva em 17 cargos. Tem cargos do nível médio ao superior. Os salários vão de R$ 3.500,00 a R$ 14.000,00. Inscrições até 14/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}

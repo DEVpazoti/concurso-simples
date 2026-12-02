@@ -15,7 +15,8 @@
     "100",
     "101",
     "102",
-    "103"
+    "103",
+    "149"
   ],
   "_motivo_pular": {
     "58": "Ariranha: a notícia descreve um benefício assistencial (frente de trabalho), não um concurso.",
@@ -53,9 +54,25 @@
   },
   "0": {
     "cargos_patch": {
-      "*": {"escolaridade": "superior", "carga_horaria_semanal": 16, "salario": 2052.25, "salario_tipo": "mensal", "taxa_inscricao": 128.0},
-      "8": {"escolaridade": "medio", "carga_horaria_semanal": 24, "salario": 3078.38, "taxa_inscricao": 98.0},
-      "9": {"escolaridade": "medio", "carga_horaria_semanal": 24, "salario": 3078.38, "taxa_inscricao": 98.0}
+      "*": {
+        "escolaridade": "superior",
+        "carga_horaria_semanal": 16,
+        "salario": 2052.25,
+        "salario_tipo": "mensal",
+        "taxa_inscricao": 128.0
+      },
+      "8": {
+        "escolaridade": "medio",
+        "carga_horaria_semanal": 24,
+        "salario": 3078.38,
+        "taxa_inscricao": 98.0
+      },
+      "9": {
+        "escolaridade": "medio",
+        "carga_horaria_semanal": 24,
+        "salario": 3078.38,
+        "taxa_inscricao": 98.0
+      }
     }
   },
   "8": {
@@ -150,5 +167,16 @@
       "Prova objetiva",
       "Prova prática"
     ]
+  },
+  "72": {
+    "data_prova": "2026-12-27"
+  },
+  "116": {
+    "banca": null
+  },
+  "154": {
+    "inscricao_inicio": null,
+    "inscricao_fim": null,
+    "data_prova": null
   }
 }

@@ -1,0 +1,47 @@
+{
+  "orgao": "Banescor - Banestes Corretora",
+  "esfera": "municipal",
+  "municipio": null,
+  "uf": "ES",
+  "numero_edital": null,
+  "banca": "Fundação Carlos Chagas",
+  "site_inscricao": null,
+  "inscricao_inicio": "2026-11-12",
+  "inscricao_fim": "2026-12-11",
+  "isencao_prazo": null,
+  "data_prova": "2027-02-21",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 4444.43,
+  "salario_max": 4444.43,
+  "taxa_min": 67.0,
+  "taxa_max": 67.0,
+  "cargos": [
+    {
+      "nome": "Assistente Securitário",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4444.43,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 67.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Banescor - Banestes Corretora abriu concurso com vagas em cadastro reserva para Assistente Securitário. Exige nível médio. O salário é de R$ 4.444,43. Inscrições até 11/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

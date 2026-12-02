@@ -3,7 +3,16 @@ import Link from "next/link";
 import { BuscaCidade, type OpcaoCidade } from "@/components/BuscaCidade";
 import { CardConcurso } from "@/components/CardConcurso";
 import { IconeSeta } from "@/components/Icones";
-import { concursos, concursosDoEstado, estaAberto, hojeISO, montarItens, vagasSomadas } from "@/lib/concursos";
+import {
+  concursos,
+  concursosDoEstado,
+  estaAberto,
+  hojeISO,
+  montarItens,
+  numerosDestaque,
+  vagasSomadas,
+  type ItemResumo,
+} from "@/lib/concursos";
 import { ESTADOS, municipiosDe, slugCidade } from "@/lib/estados";
 
 const VANTAGENS = [
@@ -25,9 +34,17 @@ export default async function Home() {
     const abertos = montarItens(concursosDoEstado(e.sigla), hoje).filter((i) => estaAberto(i.situacao));
     return { ...e, abertos: abertos.length, vagas: vagasSomadas(abertos) };
   });
-  const terminando = montarItens(concursos, hoje)
-    .filter((i) => i.situacao === "aberto")
-    .slice(0, 6);
+  const todos = montarItens(concursos, hoje);
+  const abertos = todos.filter((i) => i.situacao === "aberto");
+  const ultimosDias = abertos.filter((i) => i.diasRestantes != null && i.diasRestantes <= 7).slice(0, 4);
+  const jaMostrados = new Set(ultimosDias.map((i) => i.concurso.slug));
+  const maiorSalario = (i: ItemResumo) =>
+    Math.max(0, i.concurso.salario_max ?? 0, ...i.concurso.cargos.filter((c) => c.salario_tipo === "mensal").map((c) => c.salario ?? 0));
+  const melhoresSalarios = abertos
+    .filter((i) => !jaMostrados.has(i.concurso.slug))
+    .sort((a, b) => maiorSalario(b) - maiorSalario(a))
+    .slice(0, 4);
+  const numeros = numerosDestaque(todos);
 
   return (
     <>
@@ -42,13 +59,21 @@ export default async function Home() {
           <div className="mt-8 max-w-2xl">
             <BuscaCidade opcoes={opcoes} />
           </div>
+          <dl className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
+            {numeros.map((n) => (
+              <div key={n.rotulo}>
+                <dt className="text-sm text-emerald-100/80">{n.rotulo}</dt>
+                <dd className="text-2xl font-bold tracking-tight">{n.valor}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 
       <div className="mx-auto max-w-5xl space-y-14 px-4 pt-10">
         <section>
           <h2 className="text-xl font-bold">Escolha seu estado</h2>
-          <ul className="mt-4 grid gap-4 sm:grid-cols-3">
+          <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {resumoEstados.map((e) => (
               <li key={e.slug}>
                 <Link
@@ -73,19 +98,17 @@ export default async function Home() {
           </ul>
         </section>
 
-        {terminando.length > 0 && (
-          <section>
-            <h2 className="text-xl font-bold">Inscrições abertas</h2>
-            <p className="mt-1 text-sm text-zinc-600">Os que terminam primeiro aparecem antes.</p>
-            <ul className="mt-4 grid gap-4 md:grid-cols-2">
-              {terminando.map((item) => (
-                <li key={item.concurso.slug}>
-                  <CardConcurso item={item} mostrarUf />
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
+        <Vitrine
+          titulo="Últimos dias para se inscrever"
+          subtitulo="Inscrições que terminam nos próximos 7 dias."
+          itens={ultimosDias}
+          destaque
+        />
+        <Vitrine
+          titulo="Os maiores salários com inscrição aberta"
+          subtitulo="Para quem quer mirar alto. O valor é o do cargo que paga mais em cada concurso."
+          itens={melhoresSalarios}
+        />
 
         <section className="grid gap-6 rounded-2xl bg-white p-6 ring-1 ring-zinc-200 sm:grid-cols-3">
           {VANTAGENS.map(([t, d]) => (
@@ -97,5 +120,35 @@ export default async function Home() {
         </section>
       </div>
     </>
+  );
+}
+
+function Vitrine({
+  titulo,
+  subtitulo,
+  itens,
+  destaque = false,
+}: {
+  titulo: string;
+  subtitulo: string;
+  itens: ItemResumo[];
+  destaque?: boolean;
+}) {
+  if (!itens.length) return null;
+  return (
+    <section>
+      <div className="flex items-center gap-2">
+        {destaque && <span className="size-2.5 animate-pulse rounded-full bg-amber-500" aria-hidden />}
+        <h2 className="text-xl font-bold">{titulo}</h2>
+      </div>
+      <p className="mt-1 text-sm text-zinc-600">{subtitulo}</p>
+      <ul className="mt-4 grid gap-4 md:grid-cols-2">
+        {itens.map((item) => (
+          <li key={item.concurso.slug}>
+            <CardConcurso item={item} mostrarUf />
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }

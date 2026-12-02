@@ -1,0 +1,47 @@
+{
+  "orgao": "Câmara de São José do Alegre",
+  "esfera": "municipal",
+  "municipio": "São José do Alegre",
+  "uf": "MG",
+  "numero_edital": null,
+  "banca": null,
+  "site_inscricao": null,
+  "inscricao_inicio": "2027-01-09",
+  "inscricao_fim": "2027-01-14",
+  "isencao_prazo": null,
+  "data_prova": "2027-01-24",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 3131.31,
+  "salario_max": 3131.31,
+  "taxa_min": 90.0,
+  "taxa_max": 90.0,
+  "cargos": [
+    {
+      "nome": "Controlador Interno",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 3131.31,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 90.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Câmara de São José do Alegre abriu concurso com 1 vagas para Controlador Interno. Exige nível superior. O salário é de R$ 3.131,31. Inscrições até 14/1/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

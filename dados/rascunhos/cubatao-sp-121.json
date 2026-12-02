@@ -1,0 +1,47 @@
+{
+  "orgao": "Prefeitura de Cubatão",
+  "esfera": "municipal",
+  "municipio": "Cubatão",
+  "uf": "SP",
+  "numero_edital": null,
+  "banca": "IBAM",
+  "site_inscricao": null,
+  "inscricao_inicio": "2026-10-29",
+  "inscricao_fim": "2026-12-03",
+  "isencao_prazo": null,
+  "data_prova": "2027-01-17",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 5565.0,
+  "salario_max": 5565.0,
+  "taxa_min": 118.0,
+  "taxa_max": 118.0,
+  "cargos": [
+    {
+      "nome": "Procurador Jurídico Administrativo I",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "jurídica",
+      "requisitos": [],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 5565.0,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 118.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Cubatão abriu concurso com 1 vagas para Procurador Jurídico Administrativo I. Exige nível superior. O salário é de R$ 5.565,00. Inscrições até 3/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

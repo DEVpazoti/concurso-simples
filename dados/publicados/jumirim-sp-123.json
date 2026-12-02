@@ -1,0 +1,47 @@
+{
+  "orgao": "Prefeitura de Jumirim",
+  "esfera": "municipal",
+  "municipio": "Jumirim",
+  "uf": "SP",
+  "numero_edital": null,
+  "banca": "CEPASF",
+  "site_inscricao": null,
+  "inscricao_inicio": "2026-11-03",
+  "inscricao_fim": "2026-12-02",
+  "isencao_prazo": null,
+  "data_prova": "2026-12-20",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 2523.65,
+  "salario_max": 2523.65,
+  "taxa_min": 25.0,
+  "taxa_max": 25.0,
+  "cargos": [
+    {
+      "nome": "Motorista Plantonista",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 2523.65,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 25.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura de Jumirim abriu concurso com 1 vagas para Motorista Plantonista. Exige nível fundamental. O salário é de R$ 2.523,65. Inscrições até 2/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

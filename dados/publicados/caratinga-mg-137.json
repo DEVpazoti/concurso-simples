@@ -1,0 +1,47 @@
+{
+  "orgao": "Câmara de Caratinga",
+  "esfera": "municipal",
+  "municipio": "Caratinga",
+  "uf": "MG",
+  "numero_edital": null,
+  "banca": "Instituto Consulplan",
+  "site_inscricao": "www.institutoconsulplan.org.br",
+  "inscricao_inicio": "2026-12-07",
+  "inscricao_fim": "2027-01-05",
+  "isencao_prazo": null,
+  "data_prova": "2027-01-31",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": null,
+  "salario_min": 5182.9,
+  "salario_max": 5182.9,
+  "taxa_min": 150.0,
+  "taxa_max": 150.0,
+  "cargos": [
+    {
+      "nome": "Contador",
+      "especialidade": null,
+      "escolaridade": "superior",
+      "area": "administrativa",
+      "requisitos": [],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 5182.9,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 150.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Câmara de Caratinga abriu concurso com 1 vagas para Contador. Exige nível superior. O salário é de R$ 5.182,90. Inscrições até 5/1/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

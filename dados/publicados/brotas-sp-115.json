@@ -1,0 +1,47 @@
+{
+  "orgao": "Prefeitura da Estância Turística de Brotas",
+  "esfera": "municipal",
+  "municipio": "Brotas",
+  "uf": "SP",
+  "numero_edital": null,
+  "banca": "INEPAM",
+  "site_inscricao": "www.inepam.org.br",
+  "inscricao_inicio": "2026-11-23",
+  "inscricao_fim": "2027-01-01",
+  "isencao_prazo": null,
+  "data_prova": "2027-01-31",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 2614.88,
+  "salario_max": 2614.88,
+  "taxa_min": 85.0,
+  "taxa_max": 85.0,
+  "cargos": [
+    {
+      "nome": "Guarda Civil Municipal",
+      "especialidade": null,
+      "escolaridade": "medio",
+      "area": "segurança",
+      "requisitos": [],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2614.88,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 85.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura da Estância Turística de Brotas abriu concurso com 1 vagas e cadastro reserva para Guarda Civil Municipal. Exige nível médio. O salário é de R$ 2.614,88. Inscrições até 1/1/2027.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

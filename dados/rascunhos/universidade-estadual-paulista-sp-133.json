@@ -1,0 +1,47 @@
+{
+  "orgao": "Universidade Estadual Paulista",
+  "esfera": "estadual",
+  "municipio": null,
+  "uf": "SP",
+  "numero_edital": null,
+  "banca": null,
+  "site_inscricao": null,
+  "inscricao_inicio": "2026-11-19",
+  "inscricao_fim": "2026-12-03",
+  "isencao_prazo": null,
+  "data_prova": null,
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 1,
+  "salario_min": 6537.74,
+  "salario_max": 6537.74,
+  "taxa_min": 141.0,
+  "taxa_max": 141.0,
+  "cargos": [
+    {
+      "nome": "Assistente Administrativo II,",
+      "especialidade": "Materiais",
+      "escolaridade": "medio",
+      "area": "administrativa",
+      "requisitos": [],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": false,
+      "vagas_por_local": [],
+      "salario": 6537.74,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 141.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Universidade Estadual Paulista abriu concurso com 1 vagas para Assistente Administrativo II,. Exige nível médio. O salário é de R$ 6.537,74. Inscrições até 3/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

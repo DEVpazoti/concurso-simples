@@ -190,7 +190,7 @@ def valores(trecho: str) -> list[float]:
     return [valor(v) for v in re.findall(r"R\$\s*([\d.]+,\d{2})", trecho)]
 
 
-NAO_SALARIO = r"(aux[ií]lio|abono|cesta|cart[ãa]o|ajuda de custo|bolsa|alimenta[çc][ãa]o|vale|di[áa]ria|gratifica|receber[áa])[^R]{0,40}$"
+NAO_SALARIO = r"(aux[ií]lio|abono|cesta|cart[ãa]o|ajuda de custo|bolsa|alimenta[çc][ãa]o|refei[çc][ãa]o|vale|di[áa]ria|gratifica|receber[áa])[^$]{0,40}$"
 
 
 def salarios(trecho: str) -> list[float]:
@@ -234,7 +234,10 @@ def montar(item: dict, texto: str) -> dict:
             break
     # prova
     prova = None
-    for b in frases_com(t, r"prova.*(prevista|ocorrer|aplicad|realizad|será no dia|marcada|agendad)"):
+    # prioridade: a frase da prova objetiva (ou da "aplicação"); depois qualquer prova com data
+    objetiva = [b for b in frases_com(t, r"provas? objetivas?|a aplica[çc][ãa]o (est[áa]|ser[áa]|ocorrer)")
+                if not re.search(r"inscri|isen[çc]", b, re.I)]
+    for b in objetiva + frases_com(t, r"prova.*(prevista|ocorrer|aplicad|realizad|será no dia|marcada|agendad)"):
         ds = [d for _, d in datas(b)]
         if ds:
             prova = ds[0]

@@ -1,0 +1,47 @@
+{
+  "orgao": "Prefeitura do Município de Itapecerica da Serra",
+  "esfera": "municipal",
+  "municipio": "Itapecerica da Serra",
+  "uf": "SP",
+  "numero_edital": null,
+  "banca": "AVANÇASP",
+  "site_inscricao": null,
+  "inscricao_inicio": "2026-11-19",
+  "inscricao_fim": "2026-12-21",
+  "isencao_prazo": null,
+  "data_prova": "2027-02-14",
+  "local_prova": null,
+  "etapas": [],
+  "validade_anos": 2,
+  "salario_min": 2250.49,
+  "salario_max": 2250.49,
+  "taxa_min": 58.0,
+  "taxa_max": 58.0,
+  "cargos": [
+    {
+      "nome": "Pedreiro",
+      "especialidade": null,
+      "escolaridade": "fundamental",
+      "area": "operacional",
+      "requisitos": [],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 2250.49,
+      "salario_tipo": "mensal",
+      "salario_observacao": null,
+      "beneficios": [],
+      "carga_horaria_semanal": null,
+      "taxa_inscricao": 58.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Prefeitura do Município de Itapecerica da Serra abriu concurso com 1 vagas e cadastro reserva para Pedreiro. Exige nível fundamental. O salário é de R$ 2.250,49. Inscrições até 21/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",
+    "Escolaridade deduzida pelo nome do cargo em 1 cargo(s)."
+  ]
+}

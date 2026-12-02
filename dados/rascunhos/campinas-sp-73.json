@@ -13,7 +13,7 @@
   "local_prova": null,
   "etapas": [],
   "validade_anos": 2,
-  "salario_min": 2150.12,
+  "salario_min": 2571.28,
   "salario_max": 10428.05,
   "taxa_min": 48.0,
   "taxa_max": 78.0,
@@ -272,7 +272,7 @@
     }
   ],
   "provas": [],
-  "resumo": "Serviços Técnicos Gerais de Campinas abriu concurso com 39 vagas e cadastro reserva em 14 cargos. Tem cargos do nível fundamental ao superior. Os salários vão de R$ 2.150,12 a R$ 10.428,05. Inscrições até 4/12/2026.",
+  "resumo": "Serviços Técnicos Gerais de Campinas abriu concurso com 39 vagas e cadastro reserva em 14 cargos. Tem cargos do nível fundamental ao superior. Os salários vão de R$ 2.571,28 a R$ 10.428,05. Inscrições até 4/12/2026.",
   "campos_ausentes": [],
   "alertas": [
     "Dados montados a partir de resumo de notícia, não conferidos no edital oficial.",

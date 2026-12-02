@@ -1,0 +1,307 @@
+{
+  "orgao": "Instituto de Defesa Agropecuária e Florestal do Espírito Santo",
+  "esfera": "municipal",
+  "municipio": null,
+  "uf": "ES",
+  "numero_edital": "001/2026",
+  "banca": "IDCAP",
+  "site_inscricao": "www.idcap.org.br",
+  "inscricao_inicio": "2026-11-06",
+  "inscricao_fim": "2026-12-06",
+  "isencao_prazo": "Pedido de isenção de 6 a 7/11/2026 (encerrado).",
+  "data_prova": "2027-01-24",
+  "local_prova": "Vitória/ES (preferencialmente)",
+  "etapas": [
+    "Prova objetiva",
+    "Prova discursiva"
+  ],
+  "validade_anos": 2,
+  "salario_min": 4698.45,
+  "salario_max": 8477.66,
+  "taxa_min": 73.0,
+  "taxa_max": 83.0,
+  "cargos": [
+    {
+      "nome": "Técnico de Fiscalização e Desenvolvimento Agropecuário",
+      "especialidade": "Técnico em Agropecuária/Agrícola",
+      "escolaridade": "tecnico",
+      "area": "fiscalização",
+      "requisitos": [
+        "Ensino médio técnico em Agropecuária",
+        "Registro no conselho profissional"
+      ],
+      "vagas_total": 13,
+      "vagas_pcd": 1,
+      "vagas_negros": 3,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4698.45,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 73.0
+    },
+    {
+      "nome": "Técnico de Fiscalização e Desenvolvimento Agropecuário",
+      "especialidade": "Técnico em Cartografia/Agrimensura/Geomática/Geoprocessamento",
+      "escolaridade": "tecnico",
+      "area": "engenharia",
+      "requisitos": [
+        "Ensino médio técnico em Cartografia, Agrimensura, Geomática ou Geoprocessamento",
+        "Registro no conselho profissional"
+      ],
+      "vagas_total": 1,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4698.45,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 73.0
+    },
+    {
+      "nome": "Técnico de Fiscalização e Desenvolvimento Agropecuário",
+      "especialidade": "Técnico de Laboratório",
+      "escolaridade": "tecnico",
+      "area": "saúde",
+      "requisitos": [
+        "Ensino médio técnico em Laboratório, Análises Clínicas ou Patologia Clínica",
+        "Registro no conselho profissional"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 4698.45,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 73.0
+    },
+    {
+      "nome": "Fiscal Estadual Agropecuário",
+      "especialidade": "Engenharia Agronômica",
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Bacharelado em Engenharia Agronômica",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8477.66,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 83.0
+    },
+    {
+      "nome": "Fiscal Estadual Agropecuário",
+      "especialidade": "Medicina Veterinária",
+      "escolaridade": "superior",
+      "area": "saúde",
+      "requisitos": [
+        "Bacharelado em Medicina Veterinária",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8477.66,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 83.0
+    },
+    {
+      "nome": "Fiscal Estadual Agropecuário",
+      "especialidade": "Engenharia Florestal",
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Bacharelado em Engenharia Florestal",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8477.66,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 83.0
+    },
+    {
+      "nome": "Fiscal Estadual Agropecuário",
+      "especialidade": "Engenharia Cartográfica/Agrimensura",
+      "escolaridade": "superior",
+      "area": "engenharia",
+      "requisitos": [
+        "Bacharelado em Engenharia Cartográfica/Agrimensura",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8477.66,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 83.0
+    },
+    {
+      "nome": "Fiscal Estadual Agropecuário",
+      "especialidade": "Geografia",
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Bacharelado em Geografia",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8477.66,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 83.0
+    },
+    {
+      "nome": "Fiscal Estadual Agropecuário",
+      "especialidade": "Engenharia Química",
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Bacharelado em Engenharia Química",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8477.66,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 83.0
+    },
+    {
+      "nome": "Fiscal Estadual Agropecuário",
+      "especialidade": "Engenharia Civil",
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Bacharelado em Engenharia Civil",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8477.66,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 83.0
+    },
+    {
+      "nome": "Fiscal Estadual Agropecuário",
+      "especialidade": "Engenharia de Alimentos",
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Bacharelado em Engenharia de Alimentos",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8477.66,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 83.0
+    },
+    {
+      "nome": "Fiscal Estadual Agropecuário",
+      "especialidade": "Química",
+      "escolaridade": "superior",
+      "area": "fiscalização",
+      "requisitos": [
+        "Bacharelado em Química",
+        "Registro no conselho"
+      ],
+      "vagas_total": null,
+      "vagas_pcd": null,
+      "vagas_negros": null,
+      "cadastro_reserva": true,
+      "vagas_por_local": [],
+      "salario": 8477.66,
+      "salario_tipo": "mensal",
+      "salario_observacao": "Subsídio",
+      "beneficios": [
+        "Auxílio-alimentação de R$ 800"
+      ],
+      "carga_horaria_semanal": 40,
+      "taxa_inscricao": 83.0
+    }
+  ],
+  "provas": [],
+  "resumo": "Instituto de Defesa Agropecuária e Florestal do Espírito Santo abriu concurso com 14 vagas e cadastro reserva em 12 cargos. Tem cargos do nível técnico ao superior. Os salários vão de R$ 4.698,45 a R$ 8.477,66. Inscrições até 6/12/2026.",
+  "campos_ausentes": [],
+  "alertas": [
+    "Conferido no edital pelo extrator manual (Claude Code)."
+  ]
+}
